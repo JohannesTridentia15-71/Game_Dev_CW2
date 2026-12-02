@@ -123,6 +123,8 @@ public class AnimalInteractable : MonoBehaviour
     private void Start()
     {
         RefreshVisualState();
+        if (dialogueBox == null)
+            dialogueBox = FindFirstObjectByType<DialogueBox>();
     }
 
     private void OnDisable()
@@ -186,7 +188,7 @@ public class AnimalInteractable : MonoBehaviour
     private void Update()
     {
         if (!playerInRange) return;
-        if (dialogueBox != null && dialogueBox.IsOpen) return;
+        if (dialogueBox != null && (dialogueBox.IsOpen || dialogueBox.WasClosedThisFrame)) return;
         if (RoosterRhythmMinigame.IsMinigameOpen) return;
 
         if (Input.GetKeyDown(interactKey))
@@ -217,7 +219,6 @@ public class AnimalInteractable : MonoBehaviour
             return;
         }
 
-        // 3. Rooster training trigger while heartbroken
         // 3. Rooster training trigger while heartbroken (with 3-chance Keep Going / Give Up choice)
         if (isHeartbroken && animalType == AnimalType.Rooster)
         {

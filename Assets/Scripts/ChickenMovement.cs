@@ -31,6 +31,7 @@ public class ChickenMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();
         if (animator == null) animator = GetComponent<Animator>();
+        if (dialogueBox == null) dialogueBox = FindFirstObjectByType<DialogueBox>();
 
         baseScale = transform.localScale;
         baseMoveSpeed = moveSpeed;
@@ -44,6 +45,23 @@ public class ChickenMovement : MonoBehaviour
 
     private void Start()
     {
+        string activeScene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+
+        if (SceneTransition.TryConsumeReturnPosition(activeScene, out Vector3 doorReturnPos))
+        {
+            transform.position = doorReturnPos;
+            if (rb != null) rb.position = doorReturnPos;
+        }
+        else if (StoryManager.Instance != null
+                 && StoryManager.Instance.HasSavedOverworldPosition
+                 && StoryManager.Instance.LastOverworldSceneName == activeScene)
+        {
+            StoryManager.Instance.HasSavedOverworldPosition = false;
+            Vector3 battleReturnPos = StoryManager.Instance.LastOverworldPosition;
+            transform.position = battleReturnPos;
+            if (rb != null) rb.position = battleReturnPos;
+        }
+
         if (StoryManager.Instance != null)
         {
             StoryManager.Instance.OnStatsChanged -= ApplyPrideScaling;

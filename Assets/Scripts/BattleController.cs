@@ -489,10 +489,15 @@ public class BattleController : MonoBehaviour
     private void ReturnToOverworld()
     {
         Time.timeScale = 1f;
-        if (Application.CanStreamedLevelBeLoaded(overworldSceneName))
-            SceneManager.LoadScene(overworldSceneName);
+
+        string targetScene = (StoryManager.Instance != null && !string.IsNullOrEmpty(StoryManager.Instance.LastOverworldSceneName))
+            ? StoryManager.Instance.LastOverworldSceneName
+            : overworldSceneName;
+
+        if (Application.CanStreamedLevelBeLoaded(targetScene))
+            SceneManager.LoadScene(targetScene);
         else
-            Debug.Log("Return clicked! (Add FarmOverworld to Build Settings to return)");
+            Debug.Log($"Return clicked! (Add '{targetScene}' to Build Settings to return)");
     }
 
     private void UpdateMeters()

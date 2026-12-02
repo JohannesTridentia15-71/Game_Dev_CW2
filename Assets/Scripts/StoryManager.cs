@@ -71,6 +71,7 @@ public class StoryManager : MonoBehaviour
     [Header("Active Battle Context")]
     [SerializeField] private AnimalType defaultOpponent = AnimalType.Sheep;
     public AnimalType CurrentOpponent { get; private set; }
+    public string LastOverworldSceneName { get; set; }
     public Vector3 LastOverworldPosition { get; set; }
     public bool HasSavedOverworldPosition { get; set; }
 
@@ -137,6 +138,7 @@ public class StoryManager : MonoBehaviour
     public void StartEncounter(AnimalType opponent, Vector3 playerPosition)
     {
         CurrentOpponent = opponent;
+        LastOverworldSceneName = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
         LastOverworldPosition = playerPosition;
         HasSavedOverworldPosition = true;
     }

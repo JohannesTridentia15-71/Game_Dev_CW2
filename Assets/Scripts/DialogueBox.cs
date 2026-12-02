@@ -36,6 +36,7 @@ public class DialogueBox : MonoBehaviour
     private string currentFullLine;
     private bool isTyping;
     private bool openedThisFrame;
+    private bool closedThisFrame;
     private bool waitingForChoice;
     private Action onDialogueFinished;
 
@@ -47,6 +48,7 @@ public class DialogueBox : MonoBehaviour
     private Action pendingSecondaryCallback;
 
     public bool IsOpen => boxRoot != null && boxRoot.activeSelf;
+    public bool WasClosedThisFrame => closedThisFrame;
 
     private void Awake()
     {
@@ -81,6 +83,7 @@ public class DialogueBox : MonoBehaviour
     private void LateUpdate()
     {
         openedThisFrame = false;
+        closedThisFrame = false;
     }
 
     public void StartDialogue(IEnumerable<DialogueLine> lines, Action onComplete = null)
@@ -267,6 +270,9 @@ public class DialogueBox : MonoBehaviour
         isTyping = false;
         lineQueue.Clear();
         ClearChoiceState();
+
+        if (boxRoot != null && boxRoot.activeSelf)
+            closedThisFrame = true;
 
         if (boxRoot != null)
             boxRoot.SetActive(false);
