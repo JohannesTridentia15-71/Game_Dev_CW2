@@ -2,6 +2,12 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 
+public enum MadameHenriettePresenceMode
+{
+    AlwaysPresent,
+    OnlyWhenAlive,
+    OnlyWhenFallen
+}
 public class AnimalInteractable : MonoBehaviour
 {
     [Header("Identity")]
@@ -9,6 +15,7 @@ public class AnimalInteractable : MonoBehaviour
     [SerializeField] private bool isNeutralNPC = false;
     [Tooltip("Enable on Madame Henriette so she becomes a memorial after the midgame Eagle attack")]
     [SerializeField] private bool isMadameHenriette = false;
+    [SerializeField] private MadameHenriettePresenceMode henriettePresenceMode = MadameHenriettePresenceMode.AlwaysPresent;
     [SerializeField] private AnimalType animalType = AnimalType.Pig;
     [SerializeField] private string speakerName = "Truff";
 
@@ -147,6 +154,19 @@ public class AnimalInteractable : MonoBehaviour
         if (isMadameHenriette)
         {
             bool henrietteFallen = StoryManager.Instance != null && StoryManager.Instance.HasTriggeredMidpointTragedy;
+
+            if (henriettePresenceMode == MadameHenriettePresenceMode.OnlyWhenAlive)
+            {
+                gameObject.SetActive(!henrietteFallen);
+                return;
+            }
+
+            if (henriettePresenceMode == MadameHenriettePresenceMode.OnlyWhenFallen)
+            {
+                gameObject.SetActive(henrietteFallen);
+                if (!henrietteFallen) return;
+            }
+
             if (spriteRenderer != null)
             {
                 if (henrietteFallen && gravestoneSprite != null)

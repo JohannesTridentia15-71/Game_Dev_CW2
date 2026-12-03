@@ -358,7 +358,11 @@ public class BattleController : MonoBehaviour
             }
         }
 
-        ShowOutcome($"YOU DEFEATED {opponentLabel.ToUpper()}!\n(+HEALTH, +PRIDE)", true);
+        string victoryBanner = currentOpponent == AnimalType.Rooster
+            ? $"YOU WON THE BATTLE AGAINST {opponentLabel.ToUpper()}!\n(TUTORIAL COMPLETE)"
+            : $"YOU DEFEATED {opponentLabel.ToUpper()}!\n(+HEALTH, +PRIDE)";
+
+        ShowOutcome(victoryBanner, true);
     }
 
     private void FinishBattleBefriended()
