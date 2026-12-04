@@ -3610,7 +3610,7 @@ MonoBehaviour:
   - speakerName: Narrator
     text: Even Gustav was scared of him. And so, chaos has broken out and every animal has to fend for themselves.
   - speakerName: Narrator
-    text: The chickens have even created their own undeground fighting ring.
+    text: The chickens have even created their own underground fighting ring.
   - speakerName: Narrator
     text: 'But you, young chicken. You believe things can go back to the way they were. A world at peace. '
   - speakerName: Narrator
@@ -4193,7 +4193,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: gravestoneLines.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'befriendedLines.Array.data[0]'
@@ -4221,10 +4221,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'gravestoneLines.Array.data[1]'
-      value: 'You''ll do great against Wingston. '
+      value: 'You''ll be a great fighter. Just don''t let it get to your head too much! '
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'gravestoneLines.Array.data[2]'
+      value: 'You don''t want to know about what Gustav did to the last guy with a big ego.... '
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[3]'
       value: Go upstairs and talk to Madame Henriette.
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}

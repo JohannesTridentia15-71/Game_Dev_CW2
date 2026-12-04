@@ -10,14 +10,16 @@ public enum AnimalType
     Dog,        // Indiana Bones / Doglas
     Horse,      // Al Capony
     Pig,        // Truff
-    Eagle       // Wingston Churchill (Final Boss)
+    Eagle,       // Wingston Churchill (Final Boss)
+    MadameHenriette
 }
 
 public enum EncounterOutcome
 {
     Unvisited,
     Defeated,   // HP reached 0 -> +1 Pride, +Health
-    Befriended  // RP filled -> +Ability unlocked
+    Befriended,  // RP filled -> +Ability unlocked
+    Visited
 }
 
 public enum PrideTier
@@ -98,6 +100,8 @@ public class StoryManager : MonoBehaviour
 
     [SerializeField] private Color enragedTint = new Color(1f, 0.72f, 0.72f, 1f);
     [SerializeField] private Color friendlyTint = new Color(0.85f, 1f, 0.85f, 1f);
+    public bool PendingRoosterPostTutorialDialogue { get; set; }
+    public bool HasTalkedToMadameHenriette { get; set; }
 
     private void Awake()
     {
@@ -117,8 +121,10 @@ public class StoryManager : MonoBehaviour
     {
         CurrentLives = startingLives;
         CurrentPride = 0;
+        PendingRoosterPostTutorialDialogue = false;
         HasSavedOverworldPosition = false;
         HasTriggeredMidpointTragedy = false;
+        HasTalkedToMadameHenriette = false;
         IsHeartbroken = false;
         savedPrideBeforeHeartbreak = 0;
         savedAbilitiesBeforeHeartbreak.Clear();
@@ -192,8 +198,12 @@ public class StoryManager : MonoBehaviour
         int resolvedMainAnimals = 0;
         foreach (var kvp in animalStates)
         {
-            if (kvp.Key == AnimalType.Rooster || kvp.Key == AnimalType.Eagle) continue;
-            if (kvp.Value != EncounterOutcome.Unvisited)
+            if (kvp.Key == AnimalType.Rooster
+                || kvp.Key == AnimalType.Eagle
+                || kvp.Key == AnimalType.MadameHenriette)
+                continue;
+
+            if (kvp.Value == EncounterOutcome.Defeated || kvp.Value == EncounterOutcome.Befriended)
                 resolvedMainAnimals++;
         }
 
@@ -446,4 +456,15 @@ public class StoryManager : MonoBehaviour
         OnStatsChanged?.Invoke();
         OnGameEnded?.Invoke(GameEnding.GameOverGaveUp);
     }
+
+    public void MarkAnimalVisited(AnimalType animal)
+{
+    if (GetAnimalState(animal) == EncounterOutcome.Unvisited)
+    {
+        // Set in your animalStates dictionary and fire OnAnimalResolved / OnStatsChanged
+        animalStates[animal] = EncounterOutcome.Visited;
+        OnAnimalResolved?.Invoke(animal, EncounterOutcome.Visited);
+        OnStatsChanged?.Invoke();
+    }
+}
 }

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public enum MadameHenriettePresenceMode
 {
@@ -132,6 +133,21 @@ public class AnimalInteractable : MonoBehaviour
         RefreshVisualState();
         if (dialogueBox == null)
             dialogueBox = FindFirstObjectByType<DialogueBox>();
+
+        if (!isNeutralNPC
+            && animalType == AnimalType.Rooster
+            && StoryManager.Instance != null
+            && StoryManager.Instance.PendingRoosterPostTutorialDialogue)
+        {
+            StoryManager.Instance.PendingRoosterPostTutorialDialogue = false;
+            StartCoroutine(AutoTriggerRoosterTutorialDialogueNextFrame());
+        }
+    }
+
+    private IEnumerator AutoTriggerRoosterTutorialDialogueNextFrame()
+    {
+        yield return null;
+        TriggerInteraction();
     }
 
     private void OnDisable()
@@ -235,7 +251,17 @@ public class AnimalInteractable : MonoBehaviour
         {
             string[] neutralLines = GetPrideScaledDialogue();
             if (dialogueBox != null)
-                dialogueBox.StartDialogue(speakerName, neutralLines);
+            {
+                dialogueBox.StartDialogue(speakerName, neutralLines, onComplete: () =>
+                {
+                    if (StoryManager.Instance != null)
+                        StoryManager.Instance.MarkAnimalVisited(animalType);
+                });
+            }
+            else if (StoryManager.Instance != null)
+            {
+                StoryManager.Instance.MarkAnimalVisited(animalType);
+            }
             return;
         }
 

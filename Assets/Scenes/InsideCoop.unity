@@ -1573,7 +1573,7 @@ MonoBehaviour:
   isNeutralNPC: 1
   isMadameHenriette: 1
   henriettePresenceMode: 1
-  animalType: 0
+  animalType: 7
   speakerName: Madame Henriette
   spriteRenderer: {fileID: 452192953}
   normalAnimalSprite: {fileID: 6437974116142030555, guid: 4e097e0e519894e2a9bed3fad039b855, type: 3}
@@ -1583,8 +1583,7 @@ MonoBehaviour:
   humbleLines:
   - Hey there! It seems like you're going on an adventure.
   - Please stay safe! I'm sure you've already been told how dangerous this world can be.
-  - Please stay safe! I'm sure you've already been told how dangerous this world can be.
-  - 'But also I''d advise you to stay friendly with everyone you can. '
+  - 'But also I''d advise you to stay friendly with everyone you can, as much as possible. '
   - Except Wingston, of course! He can't be negotiated with.
   - Last thing... I have a gift for you.
   - I've been surveying the other animals, trying to understand their relationships.
@@ -2286,6 +2285,30 @@ PrefabInstance:
     - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
       propertyPath: sceneName
       value: SampleScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: dialogueBox
+      value: 
+      objectReference: {fileID: 1827004458}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: requiredAnimal
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: blockedSpeakerName
+      value: Madame Henriette
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: requireResolvedAnimal
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: blockedPushbackOffset.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797816205641834506, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
+      propertyPath: 'blockedLines.Array.data[0]'
+      value: Wait! Come speak to me before you leave!
       objectReference: {fileID: 0}
     - target: {fileID: 5488980612030128376, guid: 13d3fc1c3e886c844b8847c608d01623, type: 3}
       propertyPath: m_Name

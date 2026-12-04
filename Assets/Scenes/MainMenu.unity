@@ -1193,6 +1193,69 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1914157875}
   m_CullTransparentMesh: 1
+--- !u!1 &2045896638
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2045896640}
+  - component: {fileID: 2045896639}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2045896639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2045896638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30e0e76908494266909134250e981bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  musicSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  mainMenuTheme: {fileID: 8300000, guid: 517071d4519324c4f86eb8cf2a91a4be, type: 3}
+  combatTheme: {fileID: 8300000, guid: c82bc514f5b07464981bf00688903f98, type: 3}
+  lowPrideTheme: {fileID: 8300000, guid: 26a689b2af0954983a601919ee88badf, type: 3}
+  mediumPrideTheme: {fileID: 8300000, guid: 45f48b699c5cb47c0893f026d07bbbf6, type: 3}
+  highPrideTheme: {fileID: 8300000, guid: 401adad8558254240bfb5577ddc4797e, type: 3}
+  heartbrokenTheme: {fileID: 8300000, guid: ccdf99b62996c48c2b3ad5bceeca1468, type: 3}
+  musicVolume: 0.2
+  crossfadeDuration: 0.75
+  mainMenuSceneName: MainMenu
+  combatSceneName: Combat
+  gameOverSceneName: GameOver
+  textScrollSFX: {fileID: 8300000, guid: 444ac755fb432419694408bf55f5e6b3, type: 3}
+  textScrollVolume: 0.1
+  attackEnemySFX: {fileID: 8300000, guid: a2930d4dff89b46b6abdb25ca67ce535, type: 3}
+  hitByEnemySFX: {fileID: 8300000, guid: 516a3479b4c6f413cb0a2904a6a53703, type: 3}
+  projectileVolleySFX: {fileID: 8300000, guid: 18d71bd35195f442a9ec89691e0d4bf1, type: 3}
+  projectileVolleyVolume: 0.55
+--- !u!4 &2045896640
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2045896638}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.72469, y: 2.07669, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1201,3 +1264,4 @@ SceneRoots:
   - {fileID: 184390707}
   - {fileID: 444055230}
   - {fileID: 5668051}
+  - {fileID: 2045896640}

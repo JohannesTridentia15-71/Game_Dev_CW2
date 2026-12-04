@@ -144,6 +144,9 @@ public class EggHealth : MonoBehaviour
         invulnerabilityTimer = hitInvulnerabilityDuration;
         UpdateHealthUI();
 
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayHitByEnemy();
+
         if (currentHP <= 0f)
         {
             OnEggCracked?.Invoke();

@@ -128,6 +128,11 @@ public class ProjectileSpawner : MonoBehaviour
 
             firstVolley = false;
 
+            if (shots.Count > 0 && AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayProjectileVolley();
+            }
+
             foreach (var shot in shots)
             {
                 CreateBullet(pattern, shot.position, shot.direction, speedMult);

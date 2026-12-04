@@ -186,6 +186,13 @@ public class DialogueBox : MonoBehaviour
         for (int i = 1; i <= totalChars; i++)
         {
             bodyText.maxVisibleCharacters = i;
+
+            char currentChar = line[Mathf.Clamp(i - 1, 0, line.Length - 1)];
+            if (!char.IsWhiteSpace(currentChar) && i % 2 == 1 && AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayTextScroll();
+            }
+
             if (delay > 0f)
                 yield return new WaitForSecondsRealtime(delay);
         }

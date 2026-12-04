@@ -170,6 +170,9 @@ public class BattleController : MonoBehaviour
                 RefreshAbilitiesGuide();
             tutorialPanel.SetActive(showAtStart);
             Time.timeScale = showAtStart ? 0f : 1f;
+
+            if (showAtStart && AudioManager.Instance != null)
+                AudioManager.Instance.PauseMusic();
         }
 
         string openingPrompt = (relMods.hasActiveRule && !string.IsNullOrWhiteSpace(relMods.customBattlePrompt))
@@ -296,6 +299,10 @@ public class BattleController : MonoBehaviour
         currentEnemyHP = Mathf.Max(0f, currentEnemyHP - peckHPDamage * damageMult * prideDamageMult * storyAttackMult);
         currentEnemyRP = Mathf.Max(0f, currentEnemyRP - peckRPPenalty);
         peckTimer = activePeckCooldown * cooldownMult;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayAttackEnemy();
+
         UpdateMeters();
 
         if (currentEnemyHP <= 0f)
@@ -344,6 +351,9 @@ public class BattleController : MonoBehaviour
     private void FinishBattleDefeated()
     {
         Time.timeScale = 1f;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.StopMusic();
         EnterChoicePhase("");
         fightButton.gameObject.SetActive(false);
         runButton.gameObject.SetActive(false);
@@ -351,7 +361,11 @@ public class BattleController : MonoBehaviour
         if (StoryManager.Instance != null)
         {
             StoryManager.Instance.ResolveDefeatOpponent(currentOpponent);
-            if (currentOpponent != AnimalType.Rooster && currentOpponent != AnimalType.Eagle)
+            if (currentOpponent == AnimalType.Rooster)
+            {
+                StoryManager.Instance.PendingRoosterPostTutorialDialogue = true;
+            }
+            else if (currentOpponent != AnimalType.Eagle)
             {
                 StoryManager.Instance.PendingOverworldThought =
                     BuildPostFightReflection(currentOpponent, EncounterOutcome.Defeated);
@@ -368,6 +382,8 @@ public class BattleController : MonoBehaviour
     private void FinishBattleBefriended()
     {
         Time.timeScale = 1f;
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.StopMusic();
         EnterChoicePhase("");
         fightButton.gameObject.SetActive(false);
         runButton.gameObject.SetActive(false);
@@ -378,7 +394,11 @@ public class BattleController : MonoBehaviour
         if (StoryManager.Instance != null)
         {
             StoryManager.Instance.ResolveBefriendOpponent(currentOpponent);
-            if (currentOpponent != AnimalType.Rooster && currentOpponent != AnimalType.Eagle)
+            if (currentOpponent == AnimalType.Rooster)
+            {
+                StoryManager.Instance.PendingRoosterPostTutorialDialogue = true;
+            }
+            else if (currentOpponent != AnimalType.Eagle)
             {
                 StoryManager.Instance.PendingOverworldThought =
                     BuildPostFightReflection(currentOpponent, EncounterOutcome.Befriended);
@@ -399,7 +419,7 @@ public class BattleController : MonoBehaviour
             return new[]
             {
                 "A piercing screech echoes across the farm... Wingston Churchill swooped down on Madame Henriette!",
-                "Grief crushes your chest. Your abilities fade and your steps feel heavy—go back to the Rooster!"
+                "Grief crushes your chest. Your abilities fade and your steps feel heavy. Go back to the Rooster!"
             };
         }
 
@@ -527,6 +547,9 @@ public class BattleController : MonoBehaviour
         {
             tutorialPanel.SetActive(false);
             Time.timeScale = 1f;
+
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.ResumeMusic();
         }
     }
 
@@ -537,6 +560,9 @@ public class BattleController : MonoBehaviour
             RefreshAbilitiesGuide();
             tutorialPanel.SetActive(true);
             Time.timeScale = 0f;
+
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.PauseMusic();
         }
     }
 
