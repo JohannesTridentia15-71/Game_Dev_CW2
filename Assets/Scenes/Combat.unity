@@ -4155,13 +4155,13 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Dodge Obstacles with WASD.
+  m_text: 'Dodge projectiles with WASD.
 
 
-    Peck (attack) your enemy with Space and make them lose HP (health points).
+    Peck (attack) your enemy with the Space bar and deplete their HP (health points).
 
 
-    Depleting your own health will reset the fight
+    Depleting your own health will reset the fight.
 
 
     Dodge without pecking to build up RP (respect points).

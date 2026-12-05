@@ -102,6 +102,7 @@ public class StoryManager : MonoBehaviour
     [SerializeField] private Color friendlyTint = new Color(0.85f, 1f, 0.85f, 1f);
     public bool PendingRoosterPostTutorialDialogue { get; set; }
     public bool HasTalkedToMadameHenriette { get; set; }
+    public bool HasRelationshipBook => GetAnimalState(AnimalType.MadameHenriette) != EncounterOutcome.Unvisited;
 
     private void Awake()
     {

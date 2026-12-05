@@ -109,7 +109,8 @@ public class ChickenMovement : MonoBehaviour
         UpdateInteractPrompt();
 
         bool isTalking = dialogueBox != null && dialogueBox.IsOpen;
-        if (!canMove || isTalking)
+        bool isReadingBook = RelationshipBookUI.IsBookOpen;
+        if (!canMove || isTalking || isReadingBook)
         {
             moveInput = Vector2.zero;
             if (animator != null) animator.SetBool(IsMovingHash, false);
@@ -139,7 +140,8 @@ public class ChickenMovement : MonoBehaviour
     private void FixedUpdate()
     {
         bool isTalking = dialogueBox != null && dialogueBox.IsOpen;
-        if (!canMove || isTalking)
+        bool isReadingBook = RelationshipBookUI.IsBookOpen;
+        if (!canMove || isTalking || isReadingBook)
         {
             rb.linearVelocity = Vector2.zero;
             return;
@@ -160,7 +162,8 @@ public class ChickenMovement : MonoBehaviour
 
         bool isTalking = dialogueBox != null && dialogueBox.IsOpen;
         bool inMinigame = RoosterRhythmMinigame.IsMinigameOpen;
-        interactPrompt.SetActive(nearbyInteractablesCount > 0 && canMove && !isTalking && !inMinigame);
+        bool isReadingBook = RelationshipBookUI.IsBookOpen;
+        interactPrompt.SetActive(nearbyInteractablesCount > 0 && canMove && !isTalking && !inMinigame && !isReadingBook);
     }
 
     private IEnumerator ShowPendingThoughtNextFrame(string[] lines)
