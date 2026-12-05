@@ -625,7 +625,25 @@ MonoBehaviour:
   heartbrokenAttackMultiplier: 0.5
   heartbrokenRPMultiplier: 0.5
   defaultOpponent: 1
-  socialNetworks: []
+  socialNetworks:
+  - animal: 1
+    friends:
+    - animal: 2
+      displayName: Moogaret
+      onDefeatedLines:
+      - You killed my friend Moogaret! How dare you!
+      onBefriendedLines:
+      - 'It seems you''re good friends with Moogaret. I''ll be more generous when fighting you '
+    enemies:
+    - animal: 3
+      displayName: Indiana Bones
+      onDefeatedLines:
+      - You killed Indiana Bones? THANK GOODNESS! I hated that guy.
+      - Always let his ego control him and now he's faced his consequences.
+      - I guess you could say he barked up the wrong tree ahaha...
+      onBefriendedLines:
+      - I saw you befriend Indiana Bones.... He's awful....
+      - You'll pay for that sooner or later.
   hostileHpStep: 0.12
   hostileRpStep: 0.1
   hostileSpeedStep: 0.1
