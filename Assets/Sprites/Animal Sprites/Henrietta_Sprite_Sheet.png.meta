@@ -1,0 +1,537 @@
+fileFormatVersion: 2
+guid: d974ad44281987549883d2fe8576b7fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7900725389863730085
+    second: Henrietta_Sprite_Sheet_0
+  - first:
+      213: -1112683177121648412
+    second: Henrietta_Sprite_Sheet_1
+  - first:
+      213: 1658867734303070288
+    second: Henrietta_Sprite_Sheet_2
+  - first:
+      213: 5629078993025736460
+    second: Henrietta_Sprite_Sheet_3
+  - first:
+      213: -5153506491327976574
+    second: Henrietta_Sprite_Sheet_4
+  - first:
+      213: -8088219977298652011
+    second: Henrietta_Sprite_Sheet_5
+  - first:
+      213: 5273128552755044758
+    second: Henrietta_Sprite_Sheet_6
+  - first:
+      213: 6276907465847682517
+    second: Henrietta_Sprite_Sheet_7
+  - first:
+      213: 2922974312440467176
+    second: Henrietta_Sprite_Sheet_8
+  - first:
+      213: 1839882395062889305
+    second: Henrietta_Sprite_Sheet_9
+  - first:
+      213: -1153567597138010996
+    second: Henrietta_Sprite_Sheet_10
+  - first:
+      213: 3384803141798891375
+    second: Henrietta_Sprite_Sheet_11
+  - first:
+      213: 7955432082586243218
+    second: Henrietta_Sprite_Sheet_12
+  - first:
+      213: -8670939959193835570
+    second: Henrietta_Sprite_Sheet_13
+  - first:
+      213: -3032121429676595584
+    second: Henrietta_Sprite_Sheet_14
+  - first:
+      213: 5768057401445482413
+    second: Henrietta_Sprite_Sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 76
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 98
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5443452e1cfa5290800000000000000
+      internalID: -7900725389863730085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 98
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e07c10bb84fe80f0800000000000000
+      internalID: -1112683177121648412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 98
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058dd705a6b750710800000000000000
+      internalID: 1658867734303070288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 98
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f99ef15818e1e40800000000000000
+      internalID: 5629078993025736460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 66
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28be9bc86211b78b0800000000000000
+      internalID: -5153506491327976574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 66
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59455eba8ced0cf80800000000000000
+      internalID: -8088219977298652011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 66
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6912fe10b7aed2940800000000000000
+      internalID: 5273128552755044758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 66
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d539dd651e0c1750800000000000000
+      internalID: 6276907465847682517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee0b9c86ad709820800000000000000
+      internalID: 2922974312440467176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 34
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95be73a4a43988910800000000000000
+      internalID: 1839882395062889305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 34
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c103cd164bdffe0800000000000000
+      internalID: -1153567597138010996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 34
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f8c85268c39fe20800000000000000
+      internalID: 3384803141798891375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2909c45545f576e60800000000000000
+      internalID: 7955432082586243218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 2
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7e2873c02aaa780800000000000000
+      internalID: -8670939959193835570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 2
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086e644ef9dbbe5d0800000000000000
+      internalID: -3032121429676595584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Henrietta_Sprite_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 2
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf783965a14c0050800000000000000
+      internalID: 5768057401445482413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18224457eb9401b4e992ac0a3b613cf4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Henrietta_Sprite_Sheet_0: -7900725389863730085
+      Henrietta_Sprite_Sheet_1: -1112683177121648412
+      Henrietta_Sprite_Sheet_10: -1153567597138010996
+      Henrietta_Sprite_Sheet_11: 3384803141798891375
+      Henrietta_Sprite_Sheet_12: 7955432082586243218
+      Henrietta_Sprite_Sheet_13: -8670939959193835570
+      Henrietta_Sprite_Sheet_14: -3032121429676595584
+      Henrietta_Sprite_Sheet_15: 5768057401445482413
+      Henrietta_Sprite_Sheet_2: 1658867734303070288
+      Henrietta_Sprite_Sheet_3: 5629078993025736460
+      Henrietta_Sprite_Sheet_4: -5153506491327976574
+      Henrietta_Sprite_Sheet_5: -8088219977298652011
+      Henrietta_Sprite_Sheet_6: 5273128552755044758
+      Henrietta_Sprite_Sheet_7: 6276907465847682517
+      Henrietta_Sprite_Sheet_8: 2922974312440467176
+      Henrietta_Sprite_Sheet_9: 1839882395062889305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

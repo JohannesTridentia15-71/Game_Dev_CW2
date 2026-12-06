@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: eb0aca70e6b89a74f9c2fd5129e2a8d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5333296692256186119
+    second: Rooster_Sprite_Sheet_0
+  - first:
+      213: 3203279134148200249
+    second: Rooster_Sprite_Sheet_1
+  - first:
+      213: 5600930716966818868
+    second: Rooster_Sprite_Sheet_2
+  - first:
+      213: 9053566494256296411
+    second: Rooster_Sprite_Sheet_3
+  - first:
+      213: -164610106127590035
+    second: Rooster_Sprite_Sheet_4
+  - first:
+      213: -3841266160921887078
+    second: Rooster_Sprite_Sheet_5
+  - first:
+      213: 5349896857197690601
+    second: Rooster_Sprite_Sheet_6
+  - first:
+      213: 6357975040508375746
+    second: Rooster_Sprite_Sheet_7
+  - first:
+      213: -20794776131852061
+    second: Rooster_Sprite_Sheet_8
+  - first:
+      213: 3476913077715929901
+    second: Rooster_Sprite_Sheet_9
+  - first:
+      213: -7299365289681261425
+    second: Rooster_Sprite_Sheet_10
+  - first:
+      213: 2686810582482926883
+    second: Rooster_Sprite_Sheet_11
+  - first:
+      213: 581331176355732842
+    second: Rooster_Sprite_Sheet_12
+  - first:
+      213: 4701714971417658310
+    second: Rooster_Sprite_Sheet_13
+  - first:
+      213: 5238507559376662102
+    second: Rooster_Sprite_Sheet_14
+  - first:
+      213: 4667491050154384100
+    second: Rooster_Sprite_Sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 147
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f12b7a51da30a40800000000000000
+      internalID: 5333296692256186119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 146
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937035b9665547c20800000000000000
+      internalID: 3203279134148200249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 147
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4349164efc08abd40800000000000000
+      internalID: 5600930716966818868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 148
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1768832cab4ad70800000000000000
+      internalID: 9053566494256296411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 101
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d53d90bff27bdf0800000000000000
+      internalID: -164610106127590035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 101
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eb58e47c411bac0800000000000000
+      internalID: -3841266160921887078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 100
+        width: 49
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee3f3eb8d6ae3a40800000000000000
+      internalID: 5349896857197690601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 102
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c23d440d901c3850800000000000000
+      internalID: 6357975040508375746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 57
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e82a73e24f16bff0800000000000000
+      internalID: -20794776131852061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 57
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b0b20d50a704030800000000000000
+      internalID: 3476913077715929901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 56
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c6bb651f173ba90800000000000000
+      internalID: -7299365289681261425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 58
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db7ab4df7794520800000000000000
+      internalID: 2686810582482926883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 8
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d1b87ff9d411800800000000000000
+      internalID: 581331176355732842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 8
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c34c721bd8df3140800000000000000
+      internalID: 4701714971417658310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 7
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e28d5dedae2b840800000000000000
+      internalID: 5238507559376662102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rooster_Sprite_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 9
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea54c4716246c040800000000000000
+      internalID: 4667491050154384100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rooster_Sprite_Sheet_0: 5333296692256186119
+      Rooster_Sprite_Sheet_1: 3203279134148200249
+      Rooster_Sprite_Sheet_10: -7299365289681261425
+      Rooster_Sprite_Sheet_11: 2686810582482926883
+      Rooster_Sprite_Sheet_12: 581331176355732842
+      Rooster_Sprite_Sheet_13: 4701714971417658310
+      Rooster_Sprite_Sheet_14: 5238507559376662102
+      Rooster_Sprite_Sheet_15: 4667491050154384100
+      Rooster_Sprite_Sheet_2: 5600930716966818868
+      Rooster_Sprite_Sheet_3: 9053566494256296411
+      Rooster_Sprite_Sheet_4: -164610106127590035
+      Rooster_Sprite_Sheet_5: -3841266160921887078
+      Rooster_Sprite_Sheet_6: 5349896857197690601
+      Rooster_Sprite_Sheet_7: 6357975040508375746
+      Rooster_Sprite_Sheet_8: -20794776131852061
+      Rooster_Sprite_Sheet_9: 3476913077715929901
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
