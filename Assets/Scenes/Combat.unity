@@ -1001,11 +1001,10 @@ Transform:
   m_GameObject: {fileID: 254646907}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.33, y: -0.12, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 4.33, y: -1.51, z: 0}
+  m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1812669174}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &266131255
@@ -6619,7 +6618,8 @@ MonoBehaviour:
   animalProfiles:
   - animal: 0
     displayName: Rooster
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: 5333296692256186119, guid: eb0aca70e6b89a74f9c2fd5129e2a8d7, type: 3}
+    battleScale: {x: 10, y: 10, z: 1}
     maxHP: 100
     maxRP: 100
     rpGainPerSecond: 4
@@ -6629,7 +6629,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 1
     displayName: Wooliam Shakespeare
-    battleSprite: {fileID: 6271399085124507442, guid: 16b86ca95fccaac46ad95c578cd8249a, type: 3}
+    battleSprite: {fileID: -5049821797571674286, guid: eead828eabfa8a542ad3ba826eecfa7b, type: 3}
+    battleScale: {x: 5, y: 5, z: 1}
     maxHP: 100
     maxRP: 100
     rpGainPerSecond: 4
@@ -6639,7 +6640,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 2
     displayName: Moogaret Thatcher
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: 8194158219427027380, guid: e4f50357ef2934645b430307f0261269, type: 3}
+    battleScale: {x: 4, y: 4, z: 1}
     maxHP: 100
     maxRP: 100
     rpGainPerSecond: 5
@@ -6649,7 +6651,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 3
     displayName: Indiana Bones
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: -1455096403836856330, guid: e2ae8156fc5ae44d1b6d568f36f53439, type: 3}
+    battleScale: {x: 10, y: 10, z: 1}
     maxHP: 120
     maxRP: 100
     rpGainPerSecond: 3.5
@@ -6659,7 +6662,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 4
     displayName: Al Capony
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: 1248784056254802929, guid: b11c711a8505b4f8e8a802811a66991a, type: 3}
+    battleScale: {x: 10, y: 10, z: 1}
     maxHP: 150
     maxRP: 120
     rpGainPerSecond: 3
@@ -6669,7 +6673,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 5
     displayName: Calvin Swine
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: -3369390543426049443, guid: 003f709b6d7ef4f7e96ae50d5a8d3bff, type: 3}
+    battleScale: {x: 10, y: 10, z: 1}
     maxHP: 130
     maxRP: 100
     rpGainPerSecond: 3.5
@@ -6679,7 +6684,8 @@ MonoBehaviour:
     abilityDescription: 
   - animal: 6
     displayName: Wingston Churchill
-    battleSprite: {fileID: 1315129547176965255, guid: 9be1d7b346ece60469560798934fbebe, type: 3}
+    battleSprite: {fileID: 4980393042394730227, guid: da5eaf234030147dd9379cebe564f51d, type: 3}
+    battleScale: {x: 10, y: 10, z: 1}
     maxHP: 200
     maxRP: 200
     rpGainPerSecond: 4
@@ -7367,7 +7373,7 @@ MonoBehaviour:
   mainEncountersBeforeTragedy: 3
   heartbrokenAttackMultiplier: 0.5
   heartbrokenRPMultiplier: 0.5
-  defaultOpponent: 0
+  defaultOpponent: 6
   socialNetworks: []
   hostileHpStep: 0.12
   hostileRpStep: 0.1
@@ -7417,16 +7423,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1812669173}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 254646909}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.48, y: -1.34}
+  m_AnchoredPosition: {x: 10.39, y: -7.26}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1812669175
@@ -7476,8 +7482,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 3
-  m_fontSizeBase: 3
+  m_fontSize: 0.9
+  m_fontSizeBase: 0.9
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7515,7 +7521,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 7.8304005, y: 0.04350257, z: 5.9598026, w: 0}
+  m_margin: {x: 7.4781446, y: 0.04350257, z: 10.479603, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -8641,5 +8647,6 @@ SceneRoots:
   - {fileID: 544166975}
   - {fileID: 1485084591}
   - {fileID: 1788329040}
+  - {fileID: 1812669174}
   - {fileID: 254646909}
   - {fileID: 1114841963}

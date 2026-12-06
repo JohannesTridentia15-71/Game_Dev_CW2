@@ -10,6 +10,7 @@ public class AnimalBattleProfile
     public AnimalType animal;
     public string displayName;
     public Sprite battleSprite;
+    public Vector3 battleScale = Vector3.one;
     public float maxHP = 100f;
     public float maxRP = 100f;
     public float rpGainPerSecond = 12f;
@@ -99,8 +100,14 @@ public class BattleController : MonoBehaviour
                     activePeckCooldown = profile.peckCooldown;
                 if (!string.IsNullOrEmpty(profile.displayName))
                     opponentLabel = profile.displayName;
-                if (opponentSpriteRenderer != null && profile.battleSprite != null)
-                    opponentSpriteRenderer.sprite = profile.battleSprite;
+                if (opponentSpriteRenderer != null)
+                {
+                    if (profile.battleSprite != null)
+                        opponentSpriteRenderer.sprite = profile.battleSprite;
+
+                    Vector3 scale = profile.battleScale == Vector3.zero ? Vector3.one : profile.battleScale;
+                    opponentSpriteRenderer.transform.localScale = scale;
+                }
                 break;
             }
         }
