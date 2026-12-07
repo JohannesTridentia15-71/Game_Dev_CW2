@@ -67,6 +67,7 @@ public class BattleController : MonoBehaviour
     [SerializeField] private GameObject outcomeOverlay;
     [SerializeField] private TMP_Text outcomeText;
     [SerializeField] private Button returnButton;
+    [SerializeField] private string epilogueSceneName = "EpilogueCutscene";
     [SerializeField] private string gameOverSceneName = "GameOver";
 
     private float currentEnemyHP;
@@ -142,9 +143,6 @@ public class BattleController : MonoBehaviour
             if (opponentSpriteRenderer != null)
                 opponentSpriteRenderer.color = relMods.spriteTint;
         }
-
-        if (opponentNameText != null)
-            opponentNameText.text = opponentLabel;
 
         if (opponentNameText != null)
             opponentNameText.text = opponentLabel;
@@ -520,6 +518,15 @@ public class BattleController : MonoBehaviour
     private void ReturnToOverworld()
     {
         Time.timeScale = 1f;
+
+        if (currentOpponent == AnimalType.Eagle)
+        {
+            if (Application.CanStreamedLevelBeLoaded(epilogueSceneName))
+                SceneManager.LoadScene(epilogueSceneName);
+            else
+                Debug.LogWarning($"Epilogue scene missing! Add '{epilogueSceneName}' to Build Settings.");
+            return;
+        }
 
         string targetScene = (StoryManager.Instance != null && !string.IsNullOrEmpty(StoryManager.Instance.LastOverworldSceneName))
             ? StoryManager.Instance.LastOverworldSceneName

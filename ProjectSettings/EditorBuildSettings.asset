@@ -26,5 +26,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/InsideHouse.unity
     guid: b0cbb9544257a6c43846bde2d5e12efc
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: aca6caa6bf2914726a55f69f7c5981fb
+  - enabled: 1
+    path: Assets/Scenes/EpilogueCutscene.unity
+    guid: 033f7c6aa090b470bbe912c6a117a4b2
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

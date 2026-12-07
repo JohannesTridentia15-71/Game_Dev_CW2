@@ -4132,6 +4132,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2001311833527875383, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2001311833527875383, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2001311833527875383, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -27.74
       objectReference: {fileID: 0}
@@ -4180,6 +4188,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 238827150}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: 5333296692256186119, guid: eb0aca70e6b89a74f9c2fd5129e2a8d7, type: 3}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: normalAnimalSprite
+      value: 
+      objectReference: {fileID: 5333296692256186119, guid: eb0aca70e6b89a74f9c2fd5129e2a8d7, type: 3}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: skipTutorialChoiceLabel
+      value: Skip
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: fightTutorialChoiceLabel
+      value: Fight
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'humbleLines.Array.data[0]'
       value: Hey kid! You wanna fight? Ahahaha
       objectReference: {fileID: 0}
@@ -4213,7 +4237,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'befriendedLines.Array.data[4]'
-      value: Go upstairs and talk to Madame Henriette.
+      value: Go upstairs and talk to Madame Henrietta.
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'gravestoneLines.Array.data[0]'
@@ -4229,7 +4253,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: 'gravestoneLines.Array.data[3]'
-      value: Go upstairs and talk to Madame Henriette.
+      value: Go upstairs and talk to Madame Henrietta.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: roosterReplaySkipLines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterSkippedLines.Array.data[0]'
+      value: Alright then! Go say hello to Madame Henrietta before heading out!
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterReplaySkipLines.Array.data[0]'
+      value: You look familiar... I sense a fighting spirit inside you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterReplaySkipLines.Array.data[1]'
+      value: It seems you already know the ropes. Do you want to fight?
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterHeartbrokenLines.Array.data[0]'
+      value: Chin up, kid! Wingston may have taken Madame Henrietta, but he hasn't broken your spirit.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterInsistFinalLines.Array.data[1]'
+      value: For Madame Henrietta, and for the whole farm... please, keep going!
+      objectReference: {fileID: 0}
+    - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: 'roosterInsistFirstLines.Array.data[0]'
+      value: Give up?! Madame Henrietta didn't believe in you just so you'd fold at the first hurdle!
       objectReference: {fileID: 0}
     - target: {fileID: 6785092741266908763, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: onStartRoosterTraining.m_PersistentCalls.m_Calls.Array.data[0].m_Target

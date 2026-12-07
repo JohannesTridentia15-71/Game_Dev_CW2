@@ -10,7 +10,7 @@ public enum AnimalType
     Dog,        // Indiana Bones / Doglas
     Horse,      // Al Capony
     Pig,        // Truff
-    Eagle,       // Wingston Churchill (Final Boss)
+    Eagle,      // Wingston Churchill (Final Boss)
     MadameHenriette
 }
 
@@ -18,7 +18,7 @@ public enum EncounterOutcome
 {
     Unvisited,
     Defeated,   // HP reached 0 -> +1 Pride, +Health
-    Befriended,  // RP filled -> +Ability unlocked
+    Befriended, // RP filled -> +Ability unlocked
     Visited
 }
 
@@ -49,6 +49,8 @@ public class StoryManager : MonoBehaviour
 {
     public static StoryManager Instance { get; private set; }
 
+    public bool HasCompletedRoosterTutorial { get; private set; }
+
     [Header("Player Core Stats")]
     [SerializeField] private int startingLives = 3;
     [SerializeField] private int maxLives = 5;
@@ -56,6 +58,7 @@ public class StoryManager : MonoBehaviour
 
     public int CurrentLives { get; private set; }
     public int CurrentPride { get; private set; }
+    public GameEnding CurrentEnding { get; private set; } = GameEnding.None;
 
     [Header("Midgame Tragedy & Heartbreak")]
     [SerializeField] private int mainEncountersBeforeTragedy = 3;
@@ -122,6 +125,7 @@ public class StoryManager : MonoBehaviour
     {
         CurrentLives = startingLives;
         CurrentPride = 0;
+        CurrentEnding = GameEnding.None;
         PendingRoosterPostTutorialDialogue = false;
         HasSavedOverworldPosition = false;
         HasTriggeredMidpointTragedy = false;
@@ -131,6 +135,7 @@ public class StoryManager : MonoBehaviour
         savedAbilitiesBeforeHeartbreak.Clear();
         animalStates.Clear();
         unlockedAbilities.Clear();
+        SceneTransition.ClearReturnPosition();
 
         foreach (AnimalType animal in Enum.GetValues(typeof(AnimalType)))
         {
@@ -160,6 +165,9 @@ public class StoryManager : MonoBehaviour
             return;
         }
 
+        if (animal == AnimalType.Rooster)
+            HasCompletedRoosterTutorial = true;
+
         animalStates[animal] = EncounterOutcome.Defeated;
         CurrentLives = Mathf.Clamp(CurrentLives + 1, 0, maxLives);
 
@@ -181,6 +189,9 @@ public class StoryManager : MonoBehaviour
             return;
         }
 
+        if (animal == AnimalType.Rooster)
+            HasCompletedRoosterTutorial = true;
+
         animalStates[animal] = EncounterOutcome.Befriended;
         if (!IsHeartbroken)
         {
@@ -191,6 +202,14 @@ public class StoryManager : MonoBehaviour
         CheckMidpointTragedyTrigger();
         OnStatsChanged?.Invoke();
         OnAnimalResolved?.Invoke(animal, EncounterOutcome.Befriended);
+    }
+
+    public void SkipRoosterTutorial()
+    {
+        HasCompletedRoosterTutorial = true;
+        animalStates[AnimalType.Rooster] = EncounterOutcome.Befriended;
+        OnStatsChanged?.Invoke();
+        OnAnimalResolved?.Invoke(AnimalType.Rooster, EncounterOutcome.Befriended);
     }
 
     private void CheckMidpointTragedyTrigger()
@@ -244,6 +263,7 @@ public class StoryManager : MonoBehaviour
     {
         if (animal == AnimalType.Rooster)
         {
+            HasCompletedRoosterTutorial = true;
             animalStates[animal] = EncounterOutcome.Befriended;
             OnAnimalResolved?.Invoke(animal, EncounterOutcome.Befriended);
             return;
@@ -254,6 +274,7 @@ public class StoryManager : MonoBehaviour
 
         if (CurrentLives <= 0)
         {
+            CurrentEnding = GameEnding.GameOverLostFight;
             OnGameEnded?.Invoke(GameEnding.GameOverLostFight);
         }
     }
@@ -306,6 +327,7 @@ public class StoryManager : MonoBehaviour
             };
         }
 
+        CurrentEnding = ending;
         OnGameEnded?.Invoke(ending);
     }
 
@@ -455,18 +477,18 @@ public class StoryManager : MonoBehaviour
     public void TriggerGaveUpEnding()
     {
         CurrentLives = 0;
+        CurrentEnding = GameEnding.GameOverGaveUp;
         OnStatsChanged?.Invoke();
         OnGameEnded?.Invoke(GameEnding.GameOverGaveUp);
     }
 
     public void MarkAnimalVisited(AnimalType animal)
-{
-    if (GetAnimalState(animal) == EncounterOutcome.Unvisited)
     {
-        // Set in your animalStates dictionary and fire OnAnimalResolved / OnStatsChanged
-        animalStates[animal] = EncounterOutcome.Visited;
-        OnAnimalResolved?.Invoke(animal, EncounterOutcome.Visited);
-        OnStatsChanged?.Invoke();
+        if (GetAnimalState(animal) == EncounterOutcome.Unvisited)
+        {
+            animalStates[animal] = EncounterOutcome.Visited;
+            OnAnimalResolved?.Invoke(animal, EncounterOutcome.Visited);
+            OnStatsChanged?.Invoke();
+        }
     }
-}
 }

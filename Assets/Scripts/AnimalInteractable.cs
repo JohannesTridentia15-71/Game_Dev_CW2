@@ -53,6 +53,20 @@ public class AnimalInteractable : MonoBehaviour
         "Stay back—I won't go down without a fight!"
     };
 
+    [Header("Rooster Tutorial Skip (On Replay)")]
+    [TextArea(2, 4)]
+    [SerializeField] private string[] roosterReplaySkipLines = new[]
+    {
+        "Back for another go, kid? You already know the ropes—want to spar anyway or head straight out?"
+    };
+    [SerializeField] private string fightTutorialChoiceLabel = "Fight Tutorial";
+    [SerializeField] private string skipTutorialChoiceLabel = "Skip Tutorial";
+    [TextArea(2, 3)]
+    [SerializeField] private string[] roosterSkippedLines = new[]
+    {
+        "Alright then! Go say hello to Madame Henriette before heading out into the yard."
+    };
+
     [Header("Midgame Heartbreak Dialogue")]
     [TextArea(2, 4)]
     [SerializeField] private string[] roosterHeartbrokenLines = new[]
@@ -303,6 +317,33 @@ public class AnimalInteractable : MonoBehaviour
         {
             if (dialogueBox != null)
                 dialogueBox.StartDialogue(speakerName, heartbrokenRefuseFightLines);
+            return;
+        }
+
+        // 4b. Offer to skip the Rooster tutorial on subsequent playthroughs
+        if (animalType == AnimalType.Rooster
+            && !alreadyResolved
+            && StoryManager.Instance != null
+            && StoryManager.Instance.HasCompletedRoosterTutorial
+            && dialogueBox != null)
+        {
+            dialogueBox.StartDialogueWithChoices(
+                speakerName,
+                roosterReplaySkipLines,
+                fightTutorialChoiceLabel,
+                () =>
+                {
+                    if (startBattleAfterDialogue)
+                        BeginCombatEncounter();
+                },
+                skipTutorialChoiceLabel,
+                () =>
+                {
+                    StoryManager.Instance.SkipRoosterTutorial();
+                    if (roosterSkippedLines != null && roosterSkippedLines.Length > 0)
+                        dialogueBox.StartDialogue(speakerName, roosterSkippedLines);
+                }
+            );
             return;
         }
 
