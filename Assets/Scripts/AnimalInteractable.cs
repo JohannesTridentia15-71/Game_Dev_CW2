@@ -9,6 +9,7 @@ public enum MadameHenriettePresenceMode
     OnlyWhenAlive,
     OnlyWhenFallen
 }
+
 public class AnimalInteractable : MonoBehaviour
 {
     [Header("Identity")]
@@ -107,6 +108,7 @@ public class AnimalInteractable : MonoBehaviour
     [SerializeField] private KeyCode interactKey = KeyCode.E;
 
     private bool playerInRange;
+    private bool isStartingEncounter;
     private Transform playerTransform;
     private ChickenMovement cachedPlayer;
 
@@ -121,6 +123,11 @@ public class AnimalInteractable : MonoBehaviour
 
     private void OnEnable()
     {
+        isStartingEncounter = false;
+        playerInRange = false;
+        playerTransform = null;
+        cachedPlayer = null;
+
         if (StoryManager.Instance != null)
         {
             StoryManager.Instance.OnAnimalResolved += HandleAnimalResolved;
@@ -152,6 +159,10 @@ public class AnimalInteractable : MonoBehaviour
 
     private void OnDisable()
     {
+        playerInRange = false;
+        playerTransform = null;
+        cachedPlayer = null;
+
         if (StoryManager.Instance != null)
         {
             StoryManager.Instance.OnAnimalResolved -= HandleAnimalResolved;
@@ -183,6 +194,9 @@ public class AnimalInteractable : MonoBehaviour
                 if (!henrietteFallen) return;
             }
 
+            if (henrietteFallen)
+                FreezeAsGravestone();
+
             if (spriteRenderer != null)
             {
                 if (henrietteFallen && gravestoneSprite != null)
@@ -206,6 +220,9 @@ public class AnimalInteractable : MonoBehaviour
 
         bool isDefeated = outcome == EncounterOutcome.Defeated;
 
+        if (isDefeated)
+            FreezeAsGravestone();
+
         if (spriteRenderer != null)
         {
             if (isDefeated && gravestoneSprite != null)
@@ -223,9 +240,10 @@ public class AnimalInteractable : MonoBehaviour
 
     private void Update()
     {
-        if (!playerInRange) return;
+        if (isStartingEncounter || !playerInRange) return;
         if (dialogueBox != null && (dialogueBox.IsOpen || dialogueBox.WasClosedThisFrame)) return;
         if (RoosterRhythmMinigame.IsMinigameOpen) return;
+        if (RelationshipBookUI.IsBookOpen) return;
 
         if (Input.GetKeyDown(interactKey))
         {
@@ -235,6 +253,8 @@ public class AnimalInteractable : MonoBehaviour
 
     private void TriggerInteraction()
     {
+        if (isStartingEncounter) return;
+
         bool isHeartbroken = StoryManager.Instance != null && StoryManager.Instance.IsHeartbroken;
 
         // 1. Madame Henriette memorial after midgame tragedy
@@ -342,8 +362,20 @@ public class AnimalInteractable : MonoBehaviour
 
     private void BeginCombatEncounter()
     {
-        if (StoryManager.Instance != null && playerTransform != null)
-            StoryManager.Instance.StartEncounter(animalType, playerTransform.position);
+        if (isStartingEncounter) return;
+        isStartingEncounter = true;
+
+        if (playerTransform == null)
+        {
+            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+            if (playerObj != null)
+                playerTransform = playerObj.transform;
+        }
+
+        Vector3 returnPos = playerTransform != null ? playerTransform.position : transform.position;
+
+        if (StoryManager.Instance != null)
+            StoryManager.Instance.StartEncounter(animalType, returnPos);
 
         if (Application.CanStreamedLevelBeLoaded(combatSceneName))
             SceneManager.LoadScene(combatSceneName);
@@ -418,5 +450,23 @@ public class AnimalInteractable : MonoBehaviour
             SceneManager.LoadScene(gameOverSceneName);
         else
             Debug.LogWarning($"Game Over (Gave Up)! Add '{gameOverSceneName}' to Build Settings.");
+    }
+
+    private void FreezeAsGravestone()
+    {
+        if (TryGetComponent(out NPCWander wander))
+            wander.enabled = false;
+
+        if (TryGetComponent(out Animator anim))
+            anim.enabled = false;
+
+        if (TryGetComponent(out Rigidbody2D rb))
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.bodyType = RigidbodyType2D.Static;
+        }
+
+        if (spriteRenderer != null)
+            spriteRenderer.flipX = false;
     }
 }

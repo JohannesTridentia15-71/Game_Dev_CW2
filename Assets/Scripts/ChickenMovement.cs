@@ -47,19 +47,19 @@ public class ChickenMovement : MonoBehaviour
     {
         string activeScene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
 
-        if (SceneTransition.TryConsumeReturnPosition(activeScene, out Vector3 doorReturnPos))
-        {
-            transform.position = doorReturnPos;
-            if (rb != null) rb.position = doorReturnPos;
-        }
-        else if (StoryManager.Instance != null
-                 && StoryManager.Instance.HasSavedOverworldPosition
-                 && StoryManager.Instance.LastOverworldSceneName == activeScene)
+        if (StoryManager.Instance != null
+            && StoryManager.Instance.HasSavedOverworldPosition
+            && StoryManager.Instance.LastOverworldSceneName == activeScene)
         {
             StoryManager.Instance.HasSavedOverworldPosition = false;
             Vector3 battleReturnPos = StoryManager.Instance.LastOverworldPosition;
             transform.position = battleReturnPos;
             if (rb != null) rb.position = battleReturnPos;
+        }
+        else if (SceneTransition.TryConsumeReturnPosition(activeScene, out Vector3 doorReturnPos))
+        {
+            transform.position = doorReturnPos;
+            if (rb != null) rb.position = doorReturnPos;
         }
 
         if (StoryManager.Instance != null)

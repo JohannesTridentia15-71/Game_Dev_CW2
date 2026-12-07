@@ -148,6 +148,7 @@ public class StoryManager : MonoBehaviour
         LastOverworldSceneName = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
         LastOverworldPosition = playerPosition;
         HasSavedOverworldPosition = true;
+        SceneTransition.ClearReturnPosition();
     }
 
     // --- Battle -> Story Resolution ---
