@@ -68,8 +68,7 @@ public class DialogueBox : MonoBehaviour
 
         bool advancePressed = Input.GetKeyDown(advanceKey)
             || Input.GetKeyDown(KeyCode.Space)
-            || Input.GetKeyDown(KeyCode.Return)
-            || Input.GetMouseButtonDown(0);
+            || Input.GetKeyDown(KeyCode.Return);
 
         if (advancePressed)
         {
