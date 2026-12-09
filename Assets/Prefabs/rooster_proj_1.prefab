@@ -108,7 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   damage: 25
   lifetime: 4
-  spriteAngleOffset: 90
+  spriteAngleOffset: 270
 --- !u!61 &2013220959487226307
 BoxCollider2D:
   m_ObjectHideFlags: 0

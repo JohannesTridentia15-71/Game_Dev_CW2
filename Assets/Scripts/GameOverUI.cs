@@ -29,13 +29,18 @@ public class GameOverUI : MonoBehaviour
     [Header("Ending Artwork & Descriptions")]
     [SerializeField] private List<EndingSummaryData> endingSummaries = new List<EndingSummaryData>();
 
+    [Header("Debug Testing")]
+    [Tooltip("Enable to preview a specific ending when launching the GameOver scene directly.")]
+    [SerializeField] private bool useDebugEnding = false;
+    [SerializeField] private GameEnding debugEnding = GameEnding.Win_LowPride_BarnParty;
+
     private void Start()
     {
         Time.timeScale = 1f;
 
-        GameEnding finalEnding = StoryManager.Instance != null
-            ? StoryManager.Instance.CurrentEnding
-            : GameEnding.GameOverLostFight;
+        GameEnding finalEnding = useDebugEnding
+            ? debugEnding
+            : (StoryManager.Instance != null ? StoryManager.Instance.CurrentEnding : GameEnding.GameOverLostFight);
 
         DisplayEnding(finalEnding);
 
@@ -45,6 +50,16 @@ public class GameOverUI : MonoBehaviour
             mainMenuButton.onClick.AddListener(ReturnToMainMenu);
         }
     }
+
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        if (Application.isPlaying && useDebugEnding)
+        {
+            DisplayEnding(debugEnding);
+        }
+    }
+#endif
 
     private void DisplayEnding(GameEnding ending)
     {
@@ -69,7 +84,7 @@ public class GameOverUI : MonoBehaviour
             return;
         }
 
-        // 3. Default text for all 8 endings (still works even if you only fill in sprites!)
+        // 3. Default text for all 8 endings
         (string header, string desc) = ending switch
         {
             GameEnding.Win_LowPride_BarnParty => (
