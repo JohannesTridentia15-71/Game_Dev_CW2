@@ -719,12 +719,12 @@ MonoBehaviour:
       - I haven't spoken to him much, Gustav keeps pushing me around to do stuff.
       - But from what I know, he's a good guy!
     enemies: []
-  hostileHpStep: 0.12
-  hostileRpStep: 0.1
+  hostileHpStep: 0.15
+  hostileRpStep: 0.15
   hostileSpeedStep: 0.1
   hostileIntervalStep: 0.08
-  friendlyRpStep: 0.08
-  friendlyHpStep: 0.05
+  friendlyRpStep: 0.15
+  friendlyHpStep: 0.1
   enragedTint: {r: 1, g: 1, b: 1, a: 0}
   friendlyTint: {r: 1, g: 1, b: 1, a: 0}
 --- !u!4 &444055230

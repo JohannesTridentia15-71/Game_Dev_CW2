@@ -11,11 +11,14 @@ public class GameOverUI : MonoBehaviour
     public class EndingSummaryData
     {
         public GameEnding ending;
-        public string endingNumberHeader; // e.g. "ENDING 1 OF 8: BARNYARD PARTY"
+        public Sprite endingSprite;
+        public string endingNumberHeader; // e.g. "ENDING 1 / 8 — BARNYARD CELEBRATION"
         [TextArea(2, 4)] public string outcomeDescription;
     }
 
     [Header("UI References")]
+    [SerializeField] private Image endingImage;
+    [SerializeField] private Sprite defaultEndingSprite;
     [SerializeField] private TMP_Text endingNumberText;
     [SerializeField] private TMP_Text outcomeDescriptionText;
     [SerializeField] private Button mainMenuButton;
@@ -23,7 +26,7 @@ public class GameOverUI : MonoBehaviour
     [Header("Navigation")]
     [SerializeField] private string mainMenuSceneName = "MainMenu";
 
-    [Header("Custom Ending Descriptions (Optional)")]
+    [Header("Ending Artwork & Descriptions")]
     [SerializeField] private List<EndingSummaryData> endingSummaries = new List<EndingSummaryData>();
 
     private void Start()
@@ -46,6 +49,19 @@ public class GameOverUI : MonoBehaviour
     private void DisplayEnding(GameEnding ending)
     {
         EndingSummaryData custom = endingSummaries.Find(e => e.ending == ending);
+
+        // 1. Set the ending image (falls back to defaultEndingSprite if none assigned)
+        if (endingImage != null)
+        {
+            Sprite targetSprite = (custom != null && custom.endingSprite != null)
+                ? custom.endingSprite
+                : defaultEndingSprite;
+
+            endingImage.sprite = targetSprite;
+            endingImage.gameObject.SetActive(targetSprite != null);
+        }
+
+        // 2. Use custom header/description if provided in the Inspector
         if (custom != null && !string.IsNullOrWhiteSpace(custom.endingNumberHeader))
         {
             if (endingNumberText != null) endingNumberText.text = custom.endingNumberHeader;
@@ -53,7 +69,7 @@ public class GameOverUI : MonoBehaviour
             return;
         }
 
-        // Default text for all 8 endings
+        // 3. Default text for all 8 endings (still works even if you only fill in sprites!)
         (string header, string desc) = ending switch
         {
             GameEnding.Win_LowPride_BarnParty => (

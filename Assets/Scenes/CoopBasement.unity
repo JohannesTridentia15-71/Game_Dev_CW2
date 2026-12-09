@@ -3994,7 +3994,7 @@ MonoBehaviour:
   - speakerName: Narrator
     text: 'An instinct within you knows that you are the catalyst for freedom. '
   - speakerName: Narrator
-    text: But first, you must make your way through your first fight.
+    text: But for now, you must make your way through your first fight.
   - speakerName: Narrator
     text: A voice in your head tells you to use WASD to move and E to talk......
 --- !u!4 &1385424218

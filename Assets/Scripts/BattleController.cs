@@ -75,6 +75,7 @@ public class BattleController : MonoBehaviour
     private float activePeckCooldown;
     private float peckTimer;
     private bool inCombatRound;
+    private bool battleResolved;
     private AnimalType currentOpponent;
     private AnimalBattleProfile activeProfile;
     private string opponentLabel;
@@ -355,6 +356,7 @@ public class BattleController : MonoBehaviour
 
     private void FinishBattleDefeated()
     {
+        battleResolved = true;
         Time.timeScale = 1f;
 
         if (AudioManager.Instance != null)
@@ -386,7 +388,9 @@ public class BattleController : MonoBehaviour
 
     private void FinishBattleBefriended()
     {
+        battleResolved = true;
         Time.timeScale = 1f;
+
         if (AudioManager.Instance != null)
             AudioManager.Instance.StopMusic();
         EnterChoicePhase("");
@@ -519,7 +523,7 @@ public class BattleController : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        if (currentOpponent == AnimalType.Eagle)
+        if (battleResolved && currentOpponent == AnimalType.Eagle)
         {
             if (Application.CanStreamedLevelBeLoaded(epilogueSceneName))
                 SceneManager.LoadScene(epilogueSceneName);

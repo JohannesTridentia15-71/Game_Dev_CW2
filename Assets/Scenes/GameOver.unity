@@ -730,6 +730,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1336387696}
   m_CullTransparentMesh: 1
+--- !u!1 &1539739106
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1539739109}
+  - component: {fileID: 1539739108}
+  - component: {fileID: 1539739107}
+  m_Layer: 5
+  m_Name: EndingImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1539739107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539739106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1539739108
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539739106}
+  m_CullTransparentMesh: 1
+--- !u!224 &1539739109
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539739106}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1903768779}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 457, y: 35}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1903768775
 GameObject:
   m_ObjectHideFlags: 0
@@ -829,6 +904,7 @@ RectTransform:
   - {fileID: 1336387697}
   - {fileID: 2009101636}
   - {fileID: 1219062441}
+  - {fileID: 1539739109}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -848,17 +924,49 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bc0bc2f102fe4d15a09b101aca2ebc7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameOverUI
+  endingImage: {fileID: 1539739107}
+  defaultEndingSprite: {fileID: 0}
   endingNumberText: {fileID: 1336387698}
   outcomeDescriptionText: {fileID: 2009101637}
   mainMenuButton: {fileID: 1219062442}
   mainMenuSceneName: MainMenu
   endingSummaries:
   - ending: 1
+    endingSprite: {fileID: 0}
     endingNumberHeader: Ending 8/8
     outcomeDescription: Despite your best efforts, your egg cracked too many times and you are defeated. The farm remains in pandemonium.
   - ending: 2
+    endingSprite: {fileID: 0}
     endingNumberHeader: Ending 7/8
     outcomeDescription: 'You wallowed in your own sorrow and are unable to keep going. The remaining animals understand your pain but feel a sense of contempt.  '
+  - ending: 8
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 6/8
+    outcomeDescription: The eagle sees you as a desperate fool. Killing everyone in sight and begging for mercy when things don't go your way. The farm is eerily quiet now.
+  - ending: 8
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 6/8
+    outcomeDescription: The eagle sees you as a desperate fool. Killing everyone in sight and begging for mercy when things don't go your way. The farm is eerily quiet now.
+  - ending: 7
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 5/8
+    outcomeDescription: The eagle sees your potential, and forms a truce with you. Everyone finally has access to food again but the alliance is on shaky ground. The farm is safe but on high alert.
+  - ending: 6
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 4/8
+    outcomeDescription: Despite all odds, the eagle admires your pacifism and backs down. The animals are happy, you are happy, the eagle is happy, even Gustav is happy.
+  - ending: 5
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 3/8
+    outcomeDescription: 'The eagle is dead, but your quest for blood has come back to bite you. Gustav has grown sick of your murder and has fired his shotgun at you. The shot echoes throughout the farm, although no animal is alive to hear it. '
+  - ending: 4
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 2/8
+    outcomeDescription: 'The eagle is dead, but your ego has grown large enougn that you have hoarded all the food for yourself. The remaining animals are angry that you have used their help for selfish gain. Maybe another adventurer will seek revenge like you did. '
+  - ending: 3
+    endingSprite: {fileID: 0}
+    endingNumberHeader: Ending 1/8
+    outcomeDescription: The eagle is dead! The entire farm gathers in the barn to celebrate your achievement. You are now forever the hero of the farm. You kept your ego in check and used your pride and risk-taking at the right opportunity.
 --- !u!1 &2009101635
 GameObject:
   m_ObjectHideFlags: 0
@@ -982,7 +1090,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -177.83307, y: -272.86957, z: -1218.9283, w: -142.13235}
+  m_margin: {x: -177.83307, y: -272.86957, z: -541.7624, w: -246.05952}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

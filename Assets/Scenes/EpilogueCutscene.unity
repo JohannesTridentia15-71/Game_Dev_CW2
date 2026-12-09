@@ -366,7 +366,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -246, y: 18}
+  m_AnchoredPosition: {x: -259.5, y: 73}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &673025662
@@ -424,8 +424,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 10
-  m_fontSizeBase: 10
+  m_fontSize: 40
+  m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -463,7 +463,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -521.7736, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -833,6 +833,64 @@ MonoBehaviour:
     lines:
     - speakerName: Inner Voice
       line: No, this can't be.... I tried so hard but I couldn't do it.
+  - ending: 2
+    lines:
+    - speakerName: Inner Voice
+      line: It feels so impossible to go on. I think I will just sit in the coop for a while....
+  - ending: 8
+    lines:
+    - speakerName: Wingston Churchill
+      line: 'Ahahaha! Now? You kill and kill and kill, but only now do you want to make friends? You fool. '
+    - speakerName: Wingston Churchill
+      line: I should have just killed you earlier so you didn't waste my time.
+  - ending: 7
+    lines:
+    - speakerName: Wingston Churchill
+      line: It seems you have some good fighting spirit. Let's form a truce.... FOR NOW....
+    - speakerName: Wingston Churchill
+      line: This isn't some legally binding stuff, not like I could read or write anyways.
+  - ending: 6
+    lines:
+    - speakerName: Wingston Churchill
+      line: What? What are you doing? I don't understand...
+    - speakerName: Wingston Churchill
+      line: You've treated everyone so well. You've treated ME so well.
+    - speakerName: Wingston Churchill
+      line: No one has ever been this kind to me.
+    - speakerName: Wingston Churchill
+      line: I feel so guilty for everything I've done. I'm so sorry.
+  - ending: 5
+    lines:
+    - speakerName: Inner Voice
+      line: I win! I win I win I win!!!! Take that! LOSERRR!! LOSERRRR!
+    - speakerName: Inner Voice
+      line: I'M THE KING OF THE FARM! I CAN DO ANYTHING!
+    - speakerName: Narrator
+      line: '*Gustav walks to you*'
+    - speakerName: Gustav
+      line: 'YOU! YOU ARE AWFUL! EVERYONE IS DEAD BECAUSE OF YOU! '
+    - speakerName: Gustav
+      line: I can't just let you get away with this. I'm sorry but you have left me with no other choice.
+    - speakerName: Gustav
+      line: '*Cocks gun*'
+    - speakerName: Gustav
+      line: '*BANG*'
+    - speakerName: Gustav
+      line: (With tears flowing down his face) What do I do now?
+  - ending: 4
+    lines:
+    - speakerName: Inner Voice
+      line: I win! I win I win I win!!!! Take that! I'm the king of the farm!
+    - speakerName: Inner Voice
+      line: These crops look so yummy. I'm really hungry too.
+    - speakerName: Inner Voice
+      line: I think I'll keep them for myself.... I deserve this after all my hard work.
+  - ending: 3
+    lines:
+    - speakerName: Inner Voice
+      line: I did it! I won!
+    - speakerName: Inner Voice
+      line: Everyone is going to be so happy when I come back. I need to throw a party...
 --- !u!1 &1225823566
 GameObject:
   m_ObjectHideFlags: 0

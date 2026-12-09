@@ -3879,6 +3879,34 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -733507847
       objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: 9183207118235533729, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: Oink! Word travels fast around the farm. You've been throwing your weight around.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: '*Snort snort!* Hey there, little egg! I sniffed your weak butt from a mile away.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: 'humbleLines.Array.data[1]'
+      value: Let's fight, don't get too upset!
+      objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: gravestoneLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: 'befriendedLines.Array.data[0]'
+      value: '*Snort!* Good to see you again, partner! I bet you''re finding my ability really useful.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 5423259515944365156, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[0]'
+      value: Here lies Calvin Swine. He should have taken up modelling instead.
+      objectReference: {fileID: 0}
     - target: {fileID: 7068953706101721626, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
       propertyPath: m_Mass
       value: 9999
@@ -19672,6 +19700,50 @@ PrefabInstance:
       propertyPath: m_Constraints
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: -1417396426064693056, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: proudLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: arrogantLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: You've got some fighting spirit in you. Can you test out your skills against me?
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'proudLines.Array.data[1]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: Neighhhh! Care for a little fight with ol' Al?
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'humbleLines.Array.data[1]'
+      value: I won't hurt you too bad, I promise!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: gravestoneLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'arrogantLines.Array.data[0]'
+      value: Please..... don't hurt me. I can help you, just let me free...
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'befriendedLines.Array.data[0]'
+      value: '*Good to see you again, partner!'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433564605827432792, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[0]'
+      value: Here lies Al Capony. His gravestone smells like tobacco.
+      objectReference: {fileID: 0}
     - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
       propertyPath: m_Size.x
       value: 1.8862906
@@ -23723,6 +23795,38 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -318792907
       objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: humbleLines.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: I see you've been taking some animals down. Good job, kid!
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'proudLines.Array.data[1]'
+      value: It still won't be enough against me.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: 'Look at you! You''re so weak and feeble! '
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'humbleLines.Array.data[1]'
+      value: No amount of support from others will help you against me!
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'humbleLines.Array.data[2]'
+      value: 'I''ll turn you into the best Caesar salad I will have ever eaten. Yum yum yum! '
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'arrogantLines.Array.data[0]'
+      value: 'Oh wow you really can fight. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 1730670967459972986, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
+      propertyPath: 'arrogantLines.Array.data[1]'
+      value: No, I'm not scared, why would I be? You're still just a simple minded bird at heart.
+      objectReference: {fileID: 0}
     - target: {fileID: 3004529888387531837, guid: 723db87f047884173a453fef5f4d91d2, type: 3}
       propertyPath: m_Name
       value: EaglePrefab
@@ -24662,8 +24766,8 @@ MonoBehaviour:
   animalType: 0
   speakerName: Madame Henriette
   spriteRenderer: {fileID: 1429209928}
-  normalAnimalSprite: {fileID: 6437974116142030555, guid: 4e097e0e519894e2a9bed3fad039b855, type: 3}
-  gravestoneSprite: {fileID: 0}
+  normalAnimalSprite: {fileID: -3416819292677883479, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+  gravestoneSprite: {fileID: -3416819292677883479, guid: 48da5307de599f0479c23eee2a866754, type: 3}
   gravestoneSpeakerName: Gravestone
   disableColliderWhenDefeated: 0
   humbleLines:
@@ -30681,6 +30785,54 @@ PrefabInstance:
     - target: {fileID: 1899396193492498783, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
       value: 0.578125
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: -5177773935920642659, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: proudLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: humbleLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: arrogantLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: I can smell blood on you... You got any bones too? Let's fight and find out...
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: 'Woof! Hey kid, wanna fight? I promise I''m not all bark and no bite. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: befriendedLines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: gravestoneLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'arrogantLines.Array.data[0]'
+      value: Oh... You're so powerful. Please don't hurt me, this farm needs me!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'befriendedLines.Array.data[0]'
+      value: Good to see you again! I'm just here protecting the farm as always.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'befriendedLines.Array.data[1]'
+      value: I hope you're finding my ability useful!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3086690290572752521, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[0]'
+      value: 'Here lies Indiana Bones. His metaphorical boulder has caught up to him. '
       objectReference: {fileID: 0}
     - target: {fileID: 3431708209913344531, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
       propertyPath: m_Name

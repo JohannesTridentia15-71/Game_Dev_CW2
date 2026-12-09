@@ -1681,6 +1681,58 @@ PrefabInstance:
       propertyPath: m_Mass
       value: 9999
       objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: 8051552447022531350, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: You're becoming quite powerful, I see. Go use it for good and don't turn into a dictator.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'proudLines.Array.data[1]'
+      value: Let's do a little fight for you to test your skills.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: Moooo! Hey there. Henrietta sent you, right?
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'humbleLines.Array.data[1]'
+      value: Do you want to do a quick fight?
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: befriendedLines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: gravestoneLines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'arrogantLines.Array.data[0]'
+      value: Your soul is becoming tarnished! Why have you insisted on murder?
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'arrogantLines.Array.data[1]'
+      value: I guess I must fend for myself as best I can.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'befriendedLines.Array.data[0]'
+      value: Nice to see you again. I hope my milk is sustaining you well!
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'befriendedLines.Array.data[1]'
+      value: That's not an innuendo..... Don't be weird.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[0]'
+      value: Here lies Moogaret Thatcher. Her actions were life changing for the farm.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[1]'
+      value: Whether you think the actions were good or bad is up to your interpretation....
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 3724897409928580792, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
@@ -2243,6 +2295,54 @@ PrefabInstance:
     - target: {fileID: 8504431500409783599, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_Name
       value: SheepPrefab
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: gravestoneSprite
+      value: 
+      objectReference: {fileID: 3958695883284717336, guid: 48da5307de599f0479c23eee2a866754, type: 3}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: proudLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'proudLines.Array.data[0]'
+      value: Oh, I see you've been doing some fighting. Don't hurt me too bad ahaha.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'humbleLines.Array.data[0]'
+      value: Baaaah! Nice to meet you. Madame Henrietta has said some nice things about you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'humbleLines.Array.data[1]'
+      value: Care for a friendly fight?
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: befriendedLines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: gravestoneLines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'arrogantLines.Array.data[0]'
+      value: What is wrong with you.... You're hurting everyone.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'arrogantLines.Array.data[1]'
+      value: Please, leave me alone. I'm just a friendly sheep.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'befriendedLines.Array.data[0]'
+      value: Nice to see you again! I hope everything is going well.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'befriendedLines.Array.data[1]'
+      value: I hope my wool is protecting you sufficiently.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'gravestoneLines.Array.data[0]'
+      value: Here lies Wooliam Shakespeare. His poetry for Moogaret will go unseen.
       objectReference: {fileID: 0}
     - target: {fileID: 9149316957997923713, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_Sprite

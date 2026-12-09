@@ -456,7 +456,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 55.408356, y: 0, z: 88.00145, w: 0}
+  m_margin: {x: 38.167717, y: 0, z: 79.975006, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -531,7 +531,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -1290855366162983238, guid: 68c491c2777d1ca49bae370c6b5a7e3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -822,7 +822,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -2248273014285675650, guid: 68c491c2777d1ca49bae370c6b5a7e3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5173,7 +5173,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -2696506250795634678, guid: 68c491c2777d1ca49bae370c6b5a7e3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6440,7 +6440,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 55.408356, y: 0, z: 88.00145, w: 0}
+  m_margin: {x: 36.149506, y: 0, z: 88.00145, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -6641,7 +6641,7 @@ MonoBehaviour:
   abilitySlots:
   - sourceAnimal: 1
     hotkey: 49
-    cooldownDuration: 5
+    cooldownDuration: 15
     slotRoot: {fileID: 1638427005}
     activeHighlight: {fileID: 327500358}
     cooldownOverlay: {fileID: 212179300}
@@ -6650,7 +6650,7 @@ MonoBehaviour:
     cooldownTimer: 0
   - sourceAnimal: 2
     hotkey: 50
-    cooldownDuration: 5
+    cooldownDuration: 20
     slotRoot: {fileID: 1996983683}
     activeHighlight: {fileID: 534322093}
     cooldownOverlay: {fileID: 1912785270}
@@ -6659,7 +6659,7 @@ MonoBehaviour:
     cooldownTimer: 0
   - sourceAnimal: 3
     hotkey: 51
-    cooldownDuration: 5
+    cooldownDuration: 15
     slotRoot: {fileID: 231596367}
     activeHighlight: {fileID: 731322228}
     cooldownOverlay: {fileID: 1455673576}
@@ -6668,7 +6668,7 @@ MonoBehaviour:
     cooldownTimer: 0
   - sourceAnimal: 5
     hotkey: 52
-    cooldownDuration: 5
+    cooldownDuration: 10
     slotRoot: {fileID: 84217925}
     activeHighlight: {fileID: 735424856}
     cooldownOverlay: {fileID: 928869209}
@@ -6677,7 +6677,7 @@ MonoBehaviour:
     cooldownTimer: 0
   - sourceAnimal: 4
     hotkey: 53
-    cooldownDuration: 5
+    cooldownDuration: 10
     slotRoot: {fileID: 795290589}
     activeHighlight: {fileID: 672414916}
     cooldownOverlay: {fileID: 927909328}
@@ -7049,7 +7049,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 55.408356, y: 0, z: 88.00145, w: 0}
+  m_margin: {x: 35.91889, y: 0, z: 79.975006, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -8350,7 +8350,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 55.408356, y: 0, z: 88.00145, w: 0}
+  m_margin: {x: 36.668503, y: 0, z: 77.68175, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -8623,7 +8623,7 @@ MonoBehaviour:
     maxHP: 100
     maxRP: 100
     rpGainPerSecond: 4
-    peckCooldown: 5
+    peckCooldown: 4
     unlockedAbilityName: 
     abilityHotkeyLabel: 
     abilityDescription: 
@@ -8634,7 +8634,7 @@ MonoBehaviour:
     maxHP: 100
     maxRP: 100
     rpGainPerSecond: 4
-    peckCooldown: 2
+    peckCooldown: 3
     unlockedAbilityName: 
     abilityHotkeyLabel: 
     abilityDescription: 
@@ -8654,7 +8654,7 @@ MonoBehaviour:
     battleSprite: {fileID: -1455096403836856330, guid: e2ae8156fc5ae44d1b6d568f36f53439, type: 3}
     battleScale: {x: 10, y: 10, z: 1}
     maxHP: 120
-    maxRP: 100
+    maxRP: 110
     rpGainPerSecond: 3.5
     peckCooldown: 4
     unlockedAbilityName: 
@@ -8676,7 +8676,7 @@ MonoBehaviour:
     battleSprite: {fileID: -3369390543426049443, guid: 003f709b6d7ef4f7e96ae50d5a8d3bff, type: 3}
     battleScale: {x: 10, y: 10, z: 1}
     maxHP: 130
-    maxRP: 100
+    maxRP: 125
     rpGainPerSecond: 3.5
     peckCooldown: 4
     unlockedAbilityName: 
@@ -8687,7 +8687,7 @@ MonoBehaviour:
     battleSprite: {fileID: 4980393042394730227, guid: da5eaf234030147dd9379cebe564f51d, type: 3}
     battleScale: {x: 10, y: 10, z: 1}
     maxHP: 200
-    maxRP: 200
+    maxRP: 220
     rpGainPerSecond: 4
     peckCooldown: 5
     unlockedAbilityName: 
@@ -8994,7 +8994,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -2978653956524333172, guid: 68c491c2777d1ca49bae370c6b5a7e3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10226,7 +10226,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 55.408356, y: 0, z: 88.00145, w: 0}
+  m_margin: {x: 35.91889, y: 0, z: 77.68175, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -10301,7 +10301,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -299690340437171572, guid: 68c491c2777d1ca49bae370c6b5a7e3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
