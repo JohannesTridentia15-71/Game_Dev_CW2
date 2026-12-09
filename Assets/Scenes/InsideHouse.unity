@@ -4656,8 +4656,8 @@ MonoBehaviour:
   isNeutralNPC: 1
   isMadameHenriette: 0
   henriettePresenceMode: 0
-  animalType: 5
-  speakerName: Truff
+  animalType: 9
+  speakerName: Gustav
   spriteRenderer: {fileID: 0}
   normalAnimalSprite: {fileID: 0}
   gravestoneSprite: {fileID: 0}
@@ -7412,17 +7412,17 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.11116701, y: 1.8152186}
+    - - {x: -0.13038333, y: -0.06798129}
       - {x: -1.5933493, y: 1.7294737}
       - {x: -1.4789003, y: 0.5785518}
       - {x: -4.3631973, y: 0.33530664}
       - {x: -4.540361, y: -1.6736429}
       - {x: -0.5735831, y: -1.6721125}
       - {x: -0.45961285, y: -0.89942276}
-      - {x: 3.7869005, y: -0.8460723}
-      - {x: 3.7632785, y: -0.11561656}
-      - {x: 2.395098, y: 0.039701}
-      - {x: 2.3962169, y: 1.8776956}
+      - {x: 0.5201254, y: -0.73077434}
+      - {x: 0.957695, y: -0.11561656}
+      - {x: 1.0115229, y: -0.76738465}
+      - {x: 1.2240214, y: -0.005504191}
   m_UseDelaunayMesh: 1
 --- !u!4 &1595330962
 Transform:
@@ -7971,8 +7971,8 @@ MonoBehaviour:
   isNeutralNPC: 1
   isMadameHenriette: 0
   henriettePresenceMode: 0
-  animalType: 5
-  speakerName: Truff
+  animalType: 8
+  speakerName: Shotgun
   spriteRenderer: {fileID: 0}
   normalAnimalSprite: {fileID: 0}
   gravestoneSprite: {fileID: 0}
@@ -8053,7 +8053,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.08169168, y: -0.7060417}
+  m_Offset: {x: 0.09656644, y: -1.0648702}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -8063,7 +8063,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6732379, y: 2.4120831}
+  m_Size: {x: 3.1622896, y: 3.12974}
   m_EdgeRadius: 0
 --- !u!4 &1787072093
 Transform:

@@ -267,6 +267,7 @@ public class AnimalInteractable : MonoBehaviour
 
     private void TriggerInteraction()
     {
+        Debug.Log($"[Interact] {name} | type={animalType} | state={StoryManager.Instance?.GetAnimalState(animalType)} | startBattle={startBattleAfterDialogue}");
         if (isStartingEncounter) return;
 
         bool isHeartbroken = StoryManager.Instance != null && StoryManager.Instance.IsHeartbroken;

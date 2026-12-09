@@ -427,7 +427,7 @@ public class BattleController : MonoBehaviour
         {
             return new[]
             {
-                "A piercing screech echoes across the farm... Wingston Churchill swooped down on Madame Henriette!",
+                "A piercing screech echoes across the farm... Wingston Churchill swooped down on Madame Henrietta!",
                 "Grief crushes your chest. Your abilities fade and your steps feel heavy. Go back to the Rooster!"
             };
         }

@@ -1666,6 +1666,22 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1116349896647433056, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: m_Size.x
+      value: 1.4973345
+      objectReference: {fileID: 0}
+    - target: {fileID: 1116349896647433056, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: m_Size.y
+      value: 1.2188272
+      objectReference: {fileID: 0}
+    - target: {fileID: 1116349896647433056, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.03381872
+      objectReference: {fileID: 0}
+    - target: {fileID: 1116349896647433056, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.109413624
+      objectReference: {fileID: 0}
+    - target: {fileID: 1116349896647433056, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
       value: 1.28
       objectReference: {fileID: 0}
@@ -1814,7 +1830,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.16460544, y: -0.17657685}
+  m_Offset: {x: 0.16460544, y: -0.28996944}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1824,7 +1840,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9507891, y: 0.7668462}
+  m_Size: {x: 0.9507891, y: 0.99363136}
   m_EdgeRadius: 0
 --- !u!95 &708505399
 Animator:
@@ -2234,11 +2250,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1668534523858953311, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_Size.x
-      value: 1.0077713
+      value: 1.266503
+      objectReference: {fileID: 0}
+    - target: {fileID: 1668534523858953311, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: m_Size.y
+      value: 1.0517464
       objectReference: {fileID: 0}
     - target: {fileID: 1668534523858953311, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_Offset.x
-      value: -0.0038856268
+      value: 0.12548023
+      objectReference: {fileID: 0}
+    - target: {fileID: 1668534523858953311, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.025873184
       objectReference: {fileID: 0}
     - target: {fileID: 1668534523858953311, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x

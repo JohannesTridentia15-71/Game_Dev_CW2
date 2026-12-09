@@ -6,12 +6,14 @@ public enum AnimalType
 {
     Rooster,    // Rite of passage opponent
     Sheep,      // Molly
-    Cow,        // Mootilda
-    Dog,        // Indiana Bones / Doglas
+    Cow,        // Moogaret
+    Dog,        // Indiana Bones
     Horse,      // Al Capony
-    Pig,        // Truff
+    Pig,        // Calvin Swine
     Eagle,      // Wingston Churchill (Final Boss)
-    MadameHenriette
+    MadameHenriette,
+    Shotgun,
+    Farmer // Gustav
 }
 
 public enum EncounterOutcome
