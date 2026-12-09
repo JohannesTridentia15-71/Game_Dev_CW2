@@ -4569,6 +4569,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoosterPrefab
       objectReference: {fileID: 0}
+    - target: {fileID: 4730614647201303524, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
+      propertyPath: m_Mass
+      value: 99999
+      objectReference: {fileID: 0}
     - target: {fileID: 6136427168859686876, guid: bd8e09ee5c03b4ae79d93f7c32bc497b, type: 3}
       propertyPath: m_Sprite
       value: 

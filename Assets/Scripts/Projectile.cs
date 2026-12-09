@@ -14,6 +14,8 @@ public class Projectile : MonoBehaviour
 {
     public float damage = 25f;
     [SerializeField] private float lifetime = 6f;
+    [Tooltip("Rotation offset in degrees so the sprite's front faces the travel direction (e.g., 180 if drawn pointing Left, -90 if Up, 0 if Right).")]
+    [SerializeField] private float spriteAngleOffset = 90f;
 
     private ProjectileMovementType movementType = ProjectileMovementType.Linear;
     private Vector2 direction;
@@ -85,7 +87,7 @@ public class Projectile : MonoBehaviour
             boomerangReversed = false;
         }
 
-        RotateTowardDirection();
+        RotateTowardDirection(direction);
         Destroy(gameObject, lifetime);
     }
 
@@ -105,6 +107,7 @@ public class Projectile : MonoBehaviour
                 float waveOffset = Mathf.Cos(elapsed * waveFrequency) * waveAmplitude;
                 Vector2 velocity = (direction * speed) + (perp * waveOffset);
                 transform.Translate(velocity * dt, Space.World);
+                RotateTowardDirection(velocity);
                 break;
 
             case ProjectileMovementType.TimedHoming:
@@ -116,7 +119,7 @@ public class Projectile : MonoBehaviour
                     float newAngle = Mathf.MoveTowardsAngle(currentAngle, targetAngle, turnSpeed * dt);
                     float rad = newAngle * Mathf.Deg2Rad;
                     direction = new Vector2(Mathf.Cos(rad), Mathf.Sin(rad));
-                    RotateTowardDirection();
+                    RotateTowardDirection(direction);
                 }
                 transform.Translate(direction * speed * dt, Space.World);
                 break;
@@ -140,7 +143,7 @@ public class Projectile : MonoBehaviour
                         speed = 0f;
                         boomerangReversed = true;
                         direction = -direction;
-                        RotateTowardDirection();
+                        RotateTowardDirection(direction);
                     }
                 }
                 else
@@ -211,14 +214,15 @@ public class Projectile : MonoBehaviour
         {
             remainingBounces--;
             transform.position = pos;
-            RotateTowardDirection();
+            RotateTowardDirection(direction);
         }
     }
 
-    private void RotateTowardDirection()
+    private void RotateTowardDirection(Vector2 moveDir)
     {
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-        transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        if (moveDir.sqrMagnitude < 0.0001f) return;
+        float angle = Mathf.Atan2(moveDir.y, moveDir.x) * Mathf.Rad2Deg;
+        transform.rotation = Quaternion.Euler(0f, 0f, angle + spriteAngleOffset);
     }
 
     private void OnTriggerEnter2D(Collider2D other)

@@ -3924,7 +3924,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1702520498695657757, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4500384748243920991, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
@@ -3939,9 +3940,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4500384748243920991, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 15892027}
-    - targetCorrespondingSourceObject: {fileID: 1702520498695657757, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 213cbd8578f8e49428b6a7f85b66eeb7, type: 3}
 --- !u!1 &217876158
 GameObject:
@@ -19675,6 +19673,22 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: m_Size.x
+      value: 1.8862906
+      objectReference: {fileID: 0}
+    - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: m_Size.y
+      value: 1.61655
+      objectReference: {fileID: 0}
+    - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.057801723
+      objectReference: {fileID: 0}
+    - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.038534403
+      objectReference: {fileID: 0}
+    - target: {fileID: 5397523206165861482, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
       value: 1.48
       objectReference: {fileID: 0}
@@ -19699,7 +19713,8 @@ PrefabInstance:
       value: HorsePrefab
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8598873583972867507, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8633093008202738712, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
@@ -19714,9 +19729,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8633093008202738712, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1384029811}
-    - targetCorrespondingSourceObject: {fileID: 8598873583972867507, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: d996690ee7e094cc7bfc0788837a939d, type: 3}
 --- !u!1 &392063515
 GameObject:
@@ -24624,7 +24636,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.36842105, y: 0.36842105}
+    oldSize: {x: 0.21875, y: 0.21875}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -24668,6 +24680,12 @@ MonoBehaviour:
   arrogantLines:
   - '*Backs away nervously* Look at the size of you... Everyone''s talking about what you did.'
   - "Stay back\u2014I won't go down without a fight!"
+  roosterReplaySkipLines:
+  - "Back for another go, kid? You already know the ropes\u2014want to spar anyway or head straight out?"
+  fightTutorialChoiceLabel: Fight Tutorial
+  skipTutorialChoiceLabel: Skip Tutorial
+  roosterSkippedLines:
+  - Alright then! Go say hello to Madame Henriette before heading out into the yard.
   roosterHeartbrokenLines:
   - Chin up, kid! Wingston may have taken Madame Henriette, but he hasn't broken your spirit.
   - "Focus on my crow and steady your heart\u2014let's train until your strength comes back!"
@@ -30721,7 +30739,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6292069803788166162, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3431708209913344531, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
@@ -30736,9 +30755,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3431708209913344531, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1187085259}
-    - targetCorrespondingSourceObject: {fileID: 6292069803788166162, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 7f71f2024a1f34fdba2d6513239b53c7, type: 3}
 --- !u!1001 &2111273384
 PrefabInstance:

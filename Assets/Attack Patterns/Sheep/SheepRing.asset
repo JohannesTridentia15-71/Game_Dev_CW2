@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SheepRing
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 1
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: f554f171832db4e499d6972d11b45e6a, type: 3}
   bulletCount: 8
   bulletSpeed: 3
   duration: 3.5

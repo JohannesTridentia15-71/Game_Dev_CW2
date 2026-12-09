@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Horse2
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 5
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: d101ee080f27855488df797b1d8db2b0, type: 3}
   bulletCount: 10
   bulletSpeed: 4.2
   duration: 6

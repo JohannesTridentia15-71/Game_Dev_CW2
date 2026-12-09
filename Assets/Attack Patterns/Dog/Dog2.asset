@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dog2
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 1
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: a2d3efdededd61e45b79f86b49cf81d7, type: 3}
   bulletCount: 5
   bulletSpeed: 1.5
   duration: 2.5

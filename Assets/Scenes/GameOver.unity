@@ -854,8 +854,11 @@ MonoBehaviour:
   mainMenuSceneName: MainMenu
   endingSummaries:
   - ending: 1
-    endingNumberHeader: Ending 1/8
+    endingNumberHeader: Ending 8/8
     outcomeDescription: Despite your best efforts, your egg cracked too many times and you are defeated. The farm remains in pandemonium.
+  - ending: 2
+    endingNumberHeader: Ending 7/8
+    outcomeDescription: 'You wallowed in your own sorrow and are unable to keep going. The remaining animals understand your pain but feel a sense of contempt.  '
 --- !u!1 &2009101635
 GameObject:
   m_ObjectHideFlags: 0

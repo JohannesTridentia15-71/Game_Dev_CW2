@@ -108,6 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   damage: 25
   lifetime: 4
+  spriteAngleOffset: 90
 --- !u!61 &2013220959487226307
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -142,7 +143,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0020914525, y: 0.00023263693}
+  m_Offset: {x: 0.008396126, y: -0.011115849}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -152,5 +153,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.43365005, y: 0.90998805}
+  m_Size: {x: 0.20920344, y: 0.8217226}
   m_EdgeRadius: 0

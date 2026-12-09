@@ -8617,7 +8617,7 @@ MonoBehaviour:
   opponentSpriteRenderer: {fileID: 254646908}
   animalProfiles:
   - animal: 0
-    displayName: Rooster
+    displayName: Cluck Norris
     battleSprite: {fileID: 5333296692256186119, guid: eb0aca70e6b89a74f9c2fd5129e2a8d7, type: 3}
     battleScale: {x: 10, y: 10, z: 1}
     maxHP: 100
@@ -8713,6 +8713,7 @@ MonoBehaviour:
   outcomeOverlay: {fileID: 1057289175}
   outcomeText: {fileID: 2106542342}
   returnButton: {fileID: 1816883510}
+  epilogueSceneName: EpilogueCutscene
   gameOverSceneName: GameOver
 --- !u!4 &1485084591
 Transform:

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Eagle4
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 0
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: c00c28665e4dabe40b6bfe5d66b70fbf, type: 3}
   bulletCount: 3
   bulletSpeed: 5
   duration: 3.5

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SheepBounce
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 0
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: d90e78692a4a1c04d9d6817e4f90b151, type: 3}
   bulletCount: 7
   bulletSpeed: 3.5
   duration: 3

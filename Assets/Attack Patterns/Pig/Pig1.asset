@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Pig1
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 0
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: 49945c8651e4354429cd277c7e5af765, type: 3}
   bulletCount: 2
   bulletSpeed: 4
   duration: 3.5

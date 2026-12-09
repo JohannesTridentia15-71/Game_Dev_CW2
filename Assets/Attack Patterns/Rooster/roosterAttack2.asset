@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: roosterAttack2
   m_EditorClassIdentifier: Assembly-CSharp::AttackPatternSO
   shape: 0
-  projectileOverride: {fileID: 0}
+  projectileOverride: {fileID: 6305524168861119705, guid: 23ae980ade690f249b48e2164b4fc104, type: 3}
   bulletCount: 5
   bulletSpeed: 4.5
   duration: 3.5
