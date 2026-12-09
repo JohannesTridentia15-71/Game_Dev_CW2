@@ -1749,6 +1749,10 @@ PrefabInstance:
       propertyPath: 'gravestoneLines.Array.data[1]'
       value: Whether you think the actions were good or bad is up to your interpretation....
       objectReference: {fileID: 0}
+    - target: {fileID: 8231899957339418132, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
+      propertyPath: 'heartbrokenRefuseFightLines.Array.data[0]'
+      value: You look completely broken right now. I'm not fighting you like this, go talk to Cluck Norris
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 3724897409928580792, guid: c99f7f407b37048908a4f11d7697e219, type: 3}
@@ -2367,6 +2371,10 @@ PrefabInstance:
     - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: 'gravestoneLines.Array.data[0]'
       value: Here lies Wooliam Shakespeare. His poetry for Moogaret will go unseen.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919185793560122207, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
+      propertyPath: 'heartbrokenRefuseFightLines.Array.data[0]'
+      value: You look completely broken right now. I'm not fighting you like this, go talk to Cluck Norris
       objectReference: {fileID: 0}
     - target: {fileID: 9149316957997923713, guid: 706e3f961ac72436e9ef8e68f4f20326, type: 3}
       propertyPath: m_Sprite

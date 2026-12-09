@@ -50,6 +50,35 @@ public class EagleWander : MonoBehaviour
     private float targetHeight;
     private float stuckTimer;
     private Vector2 lastCheckPos;
+    private bool isPaused;
+
+    public void SetPaused(bool paused)
+    {
+        if (isPaused == paused) return;
+        isPaused = paused;
+
+        if (isPaused)
+        {
+            if (rb != null)
+                rb.linearVelocity = Vector2.zero;
+
+            if (animator != null)
+            {
+                animator.SetBool("isWalking", false);
+                if (state != State.Flying && state != State.TakingOff && state != State.Landing)
+                    animator.SetBool("isFlying", false);
+            }
+        }
+        else
+        {
+            ResetStuckCheck();
+            if (animator != null)
+            {
+                animator.SetBool("isWalking", state == State.Walking);
+                animator.SetBool("isFlying", state == State.TakingOff || state == State.Flying || state == State.Landing);
+            }
+        }
+    }
 
     void Start()
     {
@@ -81,6 +110,8 @@ public class EagleWander : MonoBehaviour
     // Smooth visual lift, every frame
     void Update()
     {
+        if (isPaused) return;
+
         height = Mathf.MoveTowards(height, targetHeight, liftSpeed * Time.deltaTime);
         visual.localPosition = visualStartLocal + Vector3.up * height;
     }
@@ -88,6 +119,8 @@ public class EagleWander : MonoBehaviour
     // Logic and movement, in physics steps
     void FixedUpdate()
     {
+        if (isPaused) return;
+
         switch (state)
         {
             case State.Idle:

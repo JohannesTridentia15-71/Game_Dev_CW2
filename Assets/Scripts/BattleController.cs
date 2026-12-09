@@ -498,7 +498,7 @@ public class BattleController : MonoBehaviour
             AnimalType.Sheep => "\nUNLOCKED WOOL BARRIER [1]:\n3.5s barrier that absorbs up to 2 projectiles.",
             AnimalType.Cow => "UNLOCKED FRESH MILK [2]:\nRestores +50 HP and grants 1.5s of invulnerability.",
             AnimalType.Dog => "UNLOCKED PACK FRENZY [3]:\nHalves Peck cooldown for 5 seconds.",
-            AnimalType.Pig => "UNLOCKED TRUFFLE CHARM [4]:\nDoubles RP gain for 5 seconds.",
+            AnimalType.Pig => "UNLOCKED TRUFFLE CHARM [4]:\nDoubles RP gain for 3 seconds.",
             AnimalType.Horse => "UNLOCKED GALLOP DASH [5]:\n1.5x speed for 3s + next Peck deals 1.5x damage.",
             _ => "(ABILITY UNLOCKED)"
         };
@@ -637,7 +637,7 @@ public class BattleController : MonoBehaviour
             AnimalType.Sheep => $"<b>[{keyNum}] Wool Barrier</b> - 3.5s shield that absorbs up to 2 projectiles.",
             AnimalType.Cow => $"\n<b>[{keyNum}] Fresh Milk</b> - Restores +50 HP and grants 1.5s of invulnerability.",
             AnimalType.Dog => $"\n<b>[{keyNum}] Pack Frenzy</b> - Halves Peck cooldown for 5 seconds.",
-            AnimalType.Pig => $"\n<b>[{keyNum}] Truffle Charm</b> - Doubles RP gain for 5 seconds.",
+            AnimalType.Pig => $"\n<b>[{keyNum}] Truffle Charm</b> - Doubles RP gain for 3 seconds.",
             AnimalType.Horse => $"\n<b>[{keyNum}] Gallop Dash</b> - 1.5x move speed for 3s + next Peck deals 1.5x damage.",
             _ => ""
         };

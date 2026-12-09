@@ -44,7 +44,7 @@ public class AbilityManager : MonoBehaviour
     [SerializeField, Range(0.1f, 1f)] private float packFrenzyCooldownMultiplier = 0.5f;
 
     [Header("Truffle Charm (Pig)")]
-    [SerializeField] private float truffleCharmDuration = 5f;
+    [SerializeField] private float truffleCharmDuration = 3f;
     [SerializeField] private float truffleCharmRPMultiplier = 2f;
 
     [Header("Gallop Dash (Horse)")]

@@ -123,8 +123,12 @@ public class AnimalInteractable : MonoBehaviour
 
     private bool playerInRange;
     private bool isStartingEncounter;
+    private bool isDefeatedFrozen;
     private Transform playerTransform;
     private ChickenMovement cachedPlayer;
+    private NPCWander npcWander;
+    private EagleWander eagleWander;
+    private Rigidbody2D rb;
 
     private void Awake()
     {
@@ -133,6 +137,18 @@ public class AnimalInteractable : MonoBehaviour
 
         if (normalAnimalSprite == null && spriteRenderer != null)
             normalAnimalSprite = spriteRenderer.sprite;
+
+        npcWander = GetComponentInParent<NPCWander>();
+        if (npcWander == null)
+            npcWander = GetComponentInChildren<NPCWander>();
+
+        eagleWander = GetComponentInParent<EagleWander>();
+        if (eagleWander == null)
+            eagleWander = GetComponentInChildren<EagleWander>();
+
+        rb = GetComponentInParent<Rigidbody2D>();
+        if (rb == null)
+            rb = GetComponentInChildren<Rigidbody2D>();
     }
 
     private void OnEnable()
@@ -254,8 +270,23 @@ public class AnimalInteractable : MonoBehaviour
 
     private void Update()
     {
+        bool isTalking = dialogueBox != null && dialogueBox.IsOpen;
+        bool shouldPause = isTalking || isStartingEncounter;
+
+        if (!isDefeatedFrozen && npcWander != null && npcWander.enabled == shouldPause)
+        {
+            npcWander.enabled = !shouldPause;
+            if (shouldPause && rb != null)
+                rb.linearVelocity = Vector2.zero;
+        }
+
+        if (!isDefeatedFrozen && eagleWander != null)
+        {
+            eagleWander.SetPaused(shouldPause);
+        }
+
         if (isStartingEncounter || !playerInRange) return;
-        if (dialogueBox != null && (dialogueBox.IsOpen || dialogueBox.WasClosedThisFrame)) return;
+        if (isTalking || (dialogueBox != null && dialogueBox.WasClosedThisFrame)) return;
         if (RoosterRhythmMinigame.IsMinigameOpen) return;
         if (RelationshipBookUI.IsBookOpen) return;
 
@@ -267,7 +298,6 @@ public class AnimalInteractable : MonoBehaviour
 
     private void TriggerInteraction()
     {
-        Debug.Log($"[Interact] {name} | type={animalType} | state={StoryManager.Instance?.GetAnimalState(animalType)} | startBattle={startBattleAfterDialogue}");
         if (isStartingEncounter) return;
 
         bool isHeartbroken = StoryManager.Instance != null && StoryManager.Instance.IsHeartbroken;
@@ -496,13 +526,21 @@ public class AnimalInteractable : MonoBehaviour
 
     private void FreezeAsGravestone()
     {
-        if (TryGetComponent(out NPCWander wander))
-            wander.enabled = false;
+        isDefeatedFrozen = true;
+
+        if (npcWander != null)
+            npcWander.enabled = false;
+
+        if (eagleWander != null)
+        {
+            eagleWander.SetPaused(true);
+            eagleWander.enabled = false;
+        }
 
         if (TryGetComponent(out Animator anim))
             anim.enabled = false;
 
-        if (TryGetComponent(out Rigidbody2D rb))
+        if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
             rb.bodyType = RigidbodyType2D.Static;

@@ -6633,7 +6633,7 @@ MonoBehaviour:
   freshMilkInvulnDuration: 1.5
   packFrenzyDuration: 5
   packFrenzyCooldownMultiplier: 0.5
-  truffleCharmDuration: 5
+  truffleCharmDuration: 3
   truffleCharmRPMultiplier: 2
   gallopSpeedDuration: 3
   gallopSpeedMultiplier: 1.5
@@ -6668,7 +6668,7 @@ MonoBehaviour:
     cooldownTimer: 0
   - sourceAnimal: 5
     hotkey: 52
-    cooldownDuration: 10
+    cooldownDuration: 15
     slotRoot: {fileID: 84217925}
     activeHighlight: {fileID: 735424856}
     cooldownOverlay: {fileID: 928869209}
